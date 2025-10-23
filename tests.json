@@ -1,0 +1,3613 @@
+[
+  {
+    "question": "Davlat ta’lim standartlari nimani belgilaydi?",
+    "options": [
+      "Ta’lim mazmuniga  va sifatiga qo’yiladigan talablarni belgilaydi.",
+      "Ta’lim mazmuniga  qo’yiladigan talablarni belgilaydi.",
+      "Ta’lim sifatiga  qo’yiladigan talablarni belgilaydi.",
+      "Ta’lim tizimiga qo’yiladigan talablarni belgilaydi."
+    ],
+    "correct": "Ta’lim mazmuniga  va sifatiga qo’yiladigan talablarni belgilaydi."
+  },
+  {
+    "question": "Davlat ta’lim standartlari nimani belgilaydi?",
+    "options": [
+      "Ta’lim mazmuniga  va sifatiga qo’yiladigan talablarni belgilaydi.",
+      "Ta’lim mazmuniga  qo’yiladigan talablarni belgilaydi.",
+      "Ta’lim sifatiga  qo’yiladigan talablarni belgilaydi.",
+      "Ta’lim tizimiga qo’yiladigan talablarni belgilaydi."
+    ],
+    "correct": "Ta’lim mazmuniga  va sifatiga qo’yiladigan talablarni belgilaydi."
+  },
+  {
+    "question": "Davlat ta’lim standartlari-DTS ta’lim jarayonga nechanchi yil joriy etiladi?",
+    "options": [
+      "1999 yil",
+      "2000 yil",
+      "1998 yil",
+      "2001 yil"
+    ],
+    "correct": "1999 yil"
+  },
+  {
+    "question": "Davlat ta’limi standartlari to’g’risdagi nizom qachon qabul qilingan?",
+    "options": [
+      "6 iyun 1998 yil",
+      "6 iyul 1998 yil",
+      "6 iyun 1999 yil",
+      "6 iyul 2000 yil"
+    ],
+    "correct": "6 iyun 1998 yil"
+  },
+  {
+    "question": "“Davlat ta’limi standartlari to’g’risidagi Nizom” Vazirlar Mahkamasining qaysi qarori bilan tasdiqlangan.",
+    "options": [
+      "1998 yil 5 yanvar 5-sonli qarori",
+      "2000 yil 25 yanvar 5-conli qarori",
+      "1998 yil 25 yanvar 15-sonli qarori",
+      "1999 yil  5 yanvar 25-sonli qarori"
+    ],
+    "correct": "1998 yil 5 yanvar 5-sonli qarori"
+  },
+  {
+    "question": "Milliy  dastur bo’yicha o’zlashtirilmagan bilimlarni chuqurlashtirish uzluksiz ta’limning qaysi turida amalga oshiriladi?",
+    "options": [
+      "Malaka oshirish va qayta tayyorlash.",
+      "Oliy ta`limda",
+      "Musta`qil ta`limda",
+      "Oliy ta`limdan keyingi bosqichda"
+    ],
+    "correct": "Malaka oshirish va qayta tayyorlash."
+  },
+  {
+    "question": "«Таълим тўғрисидаги» қонун қачон қабул қилинди?",
+    "options": [
+      "2020 йил 23 сентябрда",
+      "2020 йил 19  майда",
+      "2020 йил  7 августда",
+      "2019 йил  20 сентябрда"
+    ],
+    "correct": "2020 йил 23 сентябрда"
+  },
+  {
+    "question": "«Таълим тўғрисидаги» қонун неча боб ва неча моддадан иборат?",
+    "options": [
+      "11 боб, 75 модадан иборат",
+      "10 боб, 65 модадан иборат",
+      "12 боб, 85 модадан иборат",
+      "9 боб, 55 модадан иборат"
+    ],
+    "correct": "11 боб, 75 модадан иборат"
+  },
+  {
+    "question": "“Олий ва ўрта махсус таълим соҳасида бошқарувни ислоҳ қилиш чора-тадбирлари тўғрисида”ги ПФ-5763-сонли, фармон қачон кабул қилинган?",
+    "options": [
+      "2019 йил 11 июлда",
+      "2018 йил 12 июнь",
+      "2017 йил 11 май",
+      "2020 йил 11 август"
+    ],
+    "correct": "2019 йил 11 июлда"
+  },
+  {
+    "question": "“Профессионал таълим тизимини янада такомиллаштиришга доир қўшимча чора-тадбирлар тўғрисида”ги ПФ-5812-сонли фармон қачон кабул қилинган?",
+    "options": [
+      "2019 йил 6 сентябрда",
+      "2019 йил 6 октябрда",
+      "2019 йил 6 май",
+      "2021 йил август"
+    ],
+    "correct": "2019 йил 6 сентябрда"
+  },
+  {
+    "question": "Вазирлар Маҳкамасининг “Ўзбекистон Республикасида Касбий малакалар, билим ва кўникмаларни ривожлантириш миллий тизими фаолиятини ташкил этиш чоралари тўғрисида» 287-сонли карори качон кабул килинган?",
+    "options": [
+      "2020 йил 15 майда",
+      "2020 йил 25 май",
+      "2019 йил 10 июнь",
+      "2021 йил 5 март"
+    ],
+    "correct": "2020 йил 15 майда"
+  },
+  {
+    "question": "Вазирлар Маҳкамасининг «Ўзбекистон Республикасида узлуксиз бошланғич, ўрта ва ўрта махсус профессионал таълим тизимини тартибга солувчи норматив-ҳуқуқий ҳужжатларни тасдиқлаш тўғрисида»ги  466-сон қарори качон кабул килинган?",
+    "options": [
+      "2020 йил 7 августда",
+      "2018 йил 17 август",
+      "2019 йил 27 январь",
+      "2021 йил 7  февраль"
+    ],
+    "correct": "2020 йил 7 августда"
+  },
+  {
+    "question": "11 йиллик мажбурий таълим қайси укув йилидан бошлаб жорий килинди?",
+    "options": [
+      "2017-2018 ўқув йилидан",
+      "2018-2019 ўқув йилидан",
+      "2019-2020 ўқув йилидан",
+      "2016-2017 ўқув йилидан"
+    ],
+    "correct": "2017-2018 ўқув йилидан"
+  },
+  {
+    "question": "Қўллаш усулига кўра санкциянинг кандай турлари мавжуд?",
+    "options": [
+      "жазоловчи",
+      "ҳуқуқни танлаш",
+      "ҳуқуқни муҳофаза қиладиган",
+      "ҳукуқий ваколат берувчи"
+    ],
+    "correct": "жазоловчи"
+  },
+  {
+    "question": "Санкциянинг қайси тури судга қонунда кўрсатилган бир неча жазодан бирини тайинлаш имконини беради?",
+    "options": [
+      "фақат муқобил санкция",
+      "мутлоқ аниқ санкция",
+      "нисбий аниқ санкция",
+      "кумулятив санкция ва нисбий аниқ санкция"
+    ],
+    "correct": "фақат муқобил санкция"
+  },
+  {
+    "question": "Ҳаракат   доирасига    кўра   ҳуқуқ   нормалари қандай турларга бўлинади?",
+    "options": [
+      "Умумий ва махсус",
+      "Декларатив ва дефинитив",
+      "диспозитив ва императив",
+      "Умумий ва маҳаллий миқёсда харакат қилувчи"
+    ],
+    "correct": "Умумий ва махсус"
+  },
+  {
+    "question": "Ҳуқук нормасининг қайси элементи давлат мажбурлов чораларинн кўллашни кўрсатади?",
+    "options": [
+      "фақат санкция",
+      "фақат диспозиция",
+      "гипотеза ва санкция",
+      "фақат гипотеза"
+    ],
+    "correct": "фақат санкция"
+  },
+  {
+    "question": "Ҳуқуқ нормалари субъектга кўра қандай нормаларга бўлинади?",
+    "options": [
+      "Умумий ва махсус",
+      "Диспозитив ва императив",
+      "Тавсия этадиган ва коллизион",
+      "Декларатив ва дефинитив"
+    ],
+    "correct": "Умумий ва махсус"
+  },
+  {
+    "question": "Қонун ости актининг турларини кўрсатинг?",
+    "options": [
+      "Президент фармони, Вазирлар Маҳкамаси қарори",
+      "Жиноят кодекси, маъмурий кодекс, фуқаролик кодекси",
+      "\"Конституция тўғрисида\"ги қонун ва Мустақиллик асослари Декларацияси",
+      "ИИВ вазири буйруғи, Олий Мажлис қонуни"
+    ],
+    "correct": "Президент фармони, Вазирлар Маҳкамаси қарори"
+  },
+  {
+    "question": "Ўзбекистонда қайси ҳуқуқ шакли амалда?",
+    "options": [
+      "норматив акт",
+      "ҳуқуқий одат",
+      "шариат нормалари",
+      "суд прецеденти"
+    ],
+    "correct": "норматив акт"
+  },
+  {
+    "question": "Актлар ҳукуқ ижодкорлиги субъектларига кўра қандай турларга бўлинади?",
+    "options": [
+      "мансабдор шахсларнинг ҳуқуқ ижодкорлик актлари",
+      "мансабдор шахсларнинг ҳуқуқ ижодкорлик актлари",
+      "ҳалқнинг ҳуқуқ ижодкорлиги актлари",
+      "ҳалқнинг ҳуқуқ ижодкорлиги актлари"
+    ],
+    "correct": "мансабдор шахсларнинг ҳуқуқ ижодкорлик актлари"
+  },
+  {
+    "question": "Қуйидагилар ичида қайси бири устувор ҳуқуқий-норматив акт мавқеига эга?",
+    "options": [
+      "қонун",
+      "қарор",
+      "фармойиш",
+      "фармойиш"
+    ],
+    "correct": "қонун"
+  },
+  {
+    "question": "Асосий ҳуқуқ шакл манбалари тўлиқ кўрсатилган қаторни кўрсатинг:",
+    "options": [
+      "ҳуқуқий одат, юридик прецедент, норматив акт, норматив шартнома",
+      "суд ёки маъмурий прецедент ва норматив ҳуқуқий акт",
+      "одат ҳуқуқи, ҳуқуқий одат суд ёки маъмурий прецедент, норматив-ҳуқуқий акт",
+      "суд ёки маъмурий прецедент ва норматив ҳуқуқий акт"
+    ],
+    "correct": "ҳуқуқий одат, юридик прецедент, норматив акт, норматив шартнома"
+  },
+  {
+    "question": "Қонунларнинг юридик кучига кўра турларини кўрсатинг...",
+    "options": [
+      "Конституциявий қонунлар ва жорий қонунлар",
+      "Оддий ва мураккаб",
+      "умумий, махсус ва алоҳида",
+      "мураккаб"
+    ],
+    "correct": "Конституциявий қонунлар ва жорий қонунлар"
+  },
+  {
+    "question": "Қандай ҳолларда қонун ўз кучини йўқотади?",
+    "options": [
+      "амал қилиш муддати тугаганда",
+      "бевосита Президентнинг ташаббуси билан",
+      "бошқа қонун қабул қилинганда",
+      "бошқа раҳбар келганда"
+    ],
+    "correct": "амал қилиш муддати тугаганда"
+  },
+  {
+    "question": "Қандай ҳолларда қонун ўз кучини йўқотмайди?",
+    "options": [
+      "бевосита Президентнинг ташаббуси билан",
+      "амал қилиш муддати тугаганда",
+      "ҳужжатлар мўлжалланган ҳолати ўзгарганда",
+      "янги қонун қабул қилинганда"
+    ],
+    "correct": "бевосита Президентнинг ташаббуси билан"
+  },
+  {
+    "question": "Қуйидагилардан қайси бири ҳуқуқ ижодкорлиги функцияларига кирмайди?",
+    "options": [
+      "қонунларни татбиқ қилиш",
+      "қонунлар ва бошқа ҳуқуқий актлар лойиҳасини тайёрлаш",
+      "ҳуқуқда ҳал этилмаган жабҳалар (пробел)ни тўлдириб бориш",
+      "амалдаги қонунчиликни янгилаш, уни ижтимоий тараққиёт эҳтиёжларига доимо мослаштириб туриш"
+    ],
+    "correct": "қонунларни татбиқ қилиш"
+  },
+  {
+    "question": "O’quv rejasi nima?",
+    "options": [
+      "O’quv faoliyati turlari,o’quv fanlari va kurslarining tarkibi, ularni o’rganishning izchilligi va soatlardagi hajmini belgilaydigan normativ hujjat",
+      "O’quv faoliyati turlarini belgilovchi normativ hujjat",
+      "O’quv   fanlari va kurslarining Tarkibi belgilaydigan normativ hujjat",
+      "O’quv  fanlari va kurslarining o’rganishning izchilligi va soatlardagi hajmini belgilaydigan normativ hujjat"
+    ],
+    "correct": "O’quv faoliyati turlari,o’quv fanlari va kurslarining tarkibi, ularni o’rganishning izchilligi va soatlardagi hajmini belgilaydigan normativ hujjat"
+  },
+  {
+    "question": "Kompetentsiya nima?",
+    "options": [
+      "Ma`lum sohada muvaffaqiyatli faoliyat yuritish uchun  bilimlar, amaliy malakalar va shaxsiy sifatlarni qo`llash qobiliyati.",
+      "Ma`lum sohada muvaffaqiyatli faoliyat yuritish uchun bilimlarni  qo`llash qobiliyati.",
+      "Ma`lum sohada muvaffaqiyatli faoliyat yuritish uchun amaliy malakalarni qo`llash qobiliyati.",
+      "Ma`lum sohada muvaffaqiyatli faoliyat yuritish uchun shaxsiy sifatlarni qo`llash qobiliyati."
+    ],
+    "correct": "Ma`lum sohada muvaffaqiyatli faoliyat yuritish uchun  bilimlar, amaliy malakalar va shaxsiy sifatlarni qo`llash qobiliyati."
+  },
+  {
+    "question": "Ta`lim nima?",
+    "options": [
+      "Bilim berish, malaka va ko`nikmalar hosil qilish jarayoni, kishini hayotga va mehnatga tayyorlash tizimi.",
+      "Bilim berish, malaka va ko`nikmalar hosil qilish jarayoni.",
+      "Kishini hayotga va mehnatga tayyorlash tizimi.",
+      "Bilim berish va ko`nikmalar hosil qilish jarayoni."
+    ],
+    "correct": "Bilim berish, malaka va ko`nikmalar hosil qilish jarayoni, kishini hayotga va mehnatga tayyorlash tizimi."
+  },
+  {
+    "question": "Kasbiy faoliyat sohasi deganda nimani tushunasiz?",
+    "options": [
+      "Ilmiy, ijtimoiy, iqtisodiy, ishlab chiqarishda namoyon bo`ladigan kasbiy faoliyat ob`ektlari majmui.",
+      "Bilim berish va ko`nikmalar hosil qilish jarayoni.",
+      "Bilim berish, malaka va ko`nikmalar hosil qilish jarayoni.",
+      "Kishini hayotga va mehnatga tayyorlash tizimi."
+    ],
+    "correct": "Ilmiy, ijtimoiy, iqtisodiy, ishlab chiqarishda namoyon bo`ladigan kasbiy faoliyat ob`ektlari majmui."
+  },
+  {
+    "question": "Profil bu …..",
+    "options": [
+      "Namunaviy ta`lim dasturining aniq kasbiy faoliyatiga yo`naltirilgan muayyan turi yoki obyekti.",
+      "Ixtisoslik turi.",
+      "Namunaviy ta`lim dasturining bir necha kasbiy faoliyatiga yo`naltirilgan muayyan turi yoki obyekti.",
+      "Kishini hayotga va mehnatga tayyorlash tizimi."
+    ],
+    "correct": "Namunaviy ta`lim dasturining aniq kasbiy faoliyatiga yo`naltirilgan muayyan turi yoki obyekti."
+  },
+  {
+    "question": "DTS da bakalavrlarni tayyorlashda nazariy va amaliy ta`lim uchun qancha vaqt ajratilgan.",
+    "options": [
+      "136 hafta.",
+      "210 hafta.",
+      "194 hafta.",
+      "202 hafta"
+    ],
+    "correct": "136 hafta."
+  },
+  {
+    "question": "Darsning texnologik xaritasi nima uchun xizmat qiladi.",
+    "options": [
+      "O’qituvchi va o’quvchi faoliyati hamda unga taqsimlangan vaqt me’yorini har bir bosqich bo’yicha to’g’ri belgilash",
+      "Vaqt me’yorini  bosqichlar bo’yicha  belgilash",
+      "O’qituvchi faoliyatini tartibga solish",
+      "o’quvchilar faoliyatini  vaqt me’yori bo’yicha to’g’ri belgilash"
+    ],
+    "correct": "O’qituvchi va o’quvchi faoliyati hamda unga taqsimlangan vaqt me’yorini har bir bosqich bo’yicha to’g’ri belgilash"
+  },
+  {
+    "question": "O’zbekistonda ta’limni isloh qilishning bosh yo’nalishlaridan biri nima hisoblanadi?",
+    "options": [
+      "Ta’lim sifatini oshirish.",
+      "Ta’limning davomiyligini uzaytirish.",
+      "Haftalik dars soatlarini qisqartirish.",
+      "Ta’lim monitoringini kuchaytirish."
+    ],
+    "correct": "Ta’lim sifatini oshirish."
+  },
+  {
+    "question": "Metodika nima?",
+    "options": [
+      "O’quv jarayonini tashkil etish va o’tkazish bo’yicha tavsiyalar majmuasi",
+      "O’quv jarayonini  o’tkazish bo’yicha tavsiyalar majmuasi",
+      "Metodlar majmuasi",
+      "Dars jarayonini tashkil etish  bo’yicha tavsiyalar majmuasi"
+    ],
+    "correct": "O’quv jarayonini tashkil etish va o’tkazish bo’yicha tavsiyalar majmuasi"
+  },
+  {
+    "question": "Davlat ta'lim standartlari talablariga rioya qilish ustidan nazoratni kim amalga oshiradi?",
+    "options": [
+      "DTM tarkibidagi \"Kadrlar tayyorlash sifatini nazorat qilish, pedagog kadrlar va ta'lim muassasalari attestatsiyasi boshqarmasi\"",
+      "O'zbekiston Respublikasi Oliy va o'rta maxsus ta'lim vazirligi",
+      "O'zbekiston Respublikasi Moliya vazirligi",
+      "O'zbekiston Respublikasi Iqtisodiyot vazirligi"
+    ],
+    "correct": "DTM tarkibidagi \"Kadrlar tayyorlash sifatini nazorat qilish, pedagog kadrlar va ta'lim muassasalari attestatsiyasi boshqarmasi\""
+  },
+  {
+    "question": "DTSni tasdiqlash va unga o'zgartirishlar kiritish qaysi idora tomonidan amalga oshiriladi?",
+    "options": [
+      "O'zbekiston Respublikasi vazirlar mahkamasi tomonidan",
+      "O'zbekiston Respublikasi Oliy va o'rta maxsus ta'lim vazirligi",
+      "O'zbekiston Respublikasi Moliya vazirligi",
+      "O'zbekiston Respublikasi Mehnat vazirligi"
+    ],
+    "correct": "O'zbekiston Respublikasi vazirlar mahkamasi tomonidan"
+  },
+  {
+    "question": "“Menejment“ nima?",
+    "options": [
+      "bozor usulida jamoani boshqarish san’ati va mahorati",
+      "bozor bilan bog`liq faoliyat turi",
+      "xo’jalik yuritish san’ati va mahorati",
+      "bozorshunoslik san’ati va mahorati"
+    ],
+    "correct": "bozor usulida jamoani boshqarish san’ati va mahorati"
+  },
+  {
+    "question": "Umumiy sifat menejmenti uch unsuriga nimalar kiradi?",
+    "options": [
+      "total – umumiy, quality – sifat, management – menejment",
+      "ishlab chiqarish, ayirboshlash, iste’mol",
+      "product - tovar, price - narx, promotion - reklama",
+      "talab, bozor, raqobat"
+    ],
+    "correct": "total – umumiy, quality – sifat, management – menejment"
+  },
+  {
+    "question": "Umumiy sifat menejmenti o’z ichiga qanday mexanizmlarni qamrab oladi?",
+    "options": [
+      "sifat ta’minoti va sifatni takomillashtirish",
+      "miqdor nazorati va sifatni takomillashtirish",
+      "monitoring va sifatni takomillashtirish",
+      "sifat nazorati va monitoring faoliyati"
+    ],
+    "correct": "sifat ta’minoti va sifatni takomillashtirish"
+  },
+  {
+    "question": "Ta’lim sifati nima?",
+    "options": [
+      "oliy ta’limning rang-barang ehtiyojlar, maqsadlar, talablar va me’yorlarga muvofiqligidir",
+      "bu o’qituvchilar-ning darslarga kech kelmasdan o’quv yuklanmasini bajarishdir",
+      "bu ta’lim muassasasini kompetentli boshqarish va uni moddiy-texnik jihozlashdir",
+      "bu talabalarni  a’lo baholar bilan o’qishidir"
+    ],
+    "correct": "oliy ta’limning rang-barang ehtiyojlar, maqsadlar, talablar va me’yorlarga muvofiqligidir"
+  },
+  {
+    "question": "“XXI asr uchun oliy ta’lim bo’yicha xalqaro deklaratsiyasi” ga muvofiq  oliy ta’lim sohasi qaysi funksiyalari va faoliyat turlarini o’ziga qamrab oladi?",
+    "options": [
+      "o’quv va akademik dasturlar, ilmiy tadqiqotlar va stipendiyalar, kadrlar, talabalar, bino, moddiy-texnik baza va jihozlar bilan ta’minlangan-ligi, jamiyat ravnaqi uchun ishlash, akademik muhit",
+      "ta’lim tizimini sifat va miqdor tavsiflarini tartibga solish",
+      "ta’lim muassasasini kompetentli boshqarish va uni moddiy-texnik jihozlash",
+      "inson qobiliyatini yuzaga chiqarish, uning turli ta’limga bo’lgan ehtiyojlarini qondirish"
+    ],
+    "correct": "o’quv va akademik dasturlar, ilmiy tadqiqotlar va stipendiyalar, kadrlar, talabalar, bino, moddiy-texnik baza va jihozlar bilan ta’minlangan-ligi, jamiyat ravnaqi uchun ishlash, akademik muhit"
+  },
+  {
+    "question": "YUNESKO va YUNISEF ta’lim sifatini belgilovchi komponentlariga nimalar kiradi?",
+    "options": [
+      "talaba, muhit, mazmun, jarayon, natijalar",
+      "talaba, muhit, o’qituvchi, jarayon, natijalar",
+      "talaba, rahbar, mazmun, jarayon, nazorat",
+      "talaba, mijoz, mazmun, jarayon, natijalar"
+    ],
+    "correct": "talaba, muhit, mazmun, jarayon, natijalar"
+  },
+  {
+    "question": "Ta’lim tizimining sifati kimning sifatidan yuqori bo’lolmaydi?",
+    "options": [
+      "o`qituvchilarning",
+      "bitiruvchilarning",
+      "talabalarning",
+      "abituriyentlarning"
+    ],
+    "correct": "o`qituvchilarning"
+  },
+  {
+    "question": "Ta’limning qanday sifat bosqichlari mavjud?",
+    "options": [
+      "faoliyatga, jarayonga, tizimga,  zanjirsimon tizimga va  umumiy sifat menejmenti",
+      "faoliyatga, jarayonga  va zanjirsimon tizimga yo’naltirilgan  hamda  xususiy sifat menejmenti",
+      "jarayonga, tizimga va zanjirsimon tizimga yo’naltirilgan  hamda  sifat menejmenti",
+      "faoliyatga, jarayonga, tizimga va zanjirsimon tizimga yo’naltirilgan"
+    ],
+    "correct": "faoliyatga, jarayonga, tizimga,  zanjirsimon tizimga va  umumiy sifat menejmenti"
+  },
+  {
+    "question": "Ta`lim sifatini boshqarishning Deminga davri qanday bosqichlarda kechadi?",
+    "options": [
+      "rejalashtirish, bajarish, nazorat, faoliyat",
+      "ishlab chiqarish, bajarish, nazorat, faoliyat",
+      "moliyalash-tirish, bajarish, nazorat, faoliyat",
+      "rejalashtirish, bajarish, marketing, faoliyat"
+    ],
+    "correct": "rejalashtirish, bajarish, nazorat, faoliyat"
+  },
+  {
+    "question": "Ta’lim sifatini yuksaltirish vositalariga nimalar kiradi?",
+    "options": [
+      "DTS, OTM ni attestatsiya va akkreditatsiya-lash, sifat monitoringi, reyting va kredit tizimi",
+      "o’quv rejalarni bajarish, didaktiv materiallari-ning mavjudligi",
+      "Sinfxonalar-ning tozaligi, oliygohning obodonlashti-rilganlik holati",
+      "majlislarning vaqtida o’tkazilishi, hujjatlarning to’g`ri yuritilishi"
+    ],
+    "correct": "DTS, OTM ni attestatsiya va akkreditatsiya-lash, sifat monitoringi, reyting va kredit tizimi"
+  },
+  {
+    "question": "O’zbekiton respublikasi Vazirlar Mahkamasining  respublika oliy ta’lim muassasalari reytingini baholash tizimini joriy etish to’g’risidagi qarori qachon va nechanchi son bilan qabul qilingan?",
+    "options": [
+      "2012 yil 29 dekabrdagi 371-sonli qarori",
+      "2011 yil 29 dekabrdagi 371-sonli qarori",
+      "2012 yil 29 dekabrdagi 365-sonli qarori",
+      "2013 yil 29 yanvardagi 371-sonli qarori"
+    ],
+    "correct": "2012 yil 29 dekabrdagi 371-sonli qarori"
+  },
+  {
+    "question": "Ta’lim sifatining eng muhim tavsiflari nimalardan iborat?",
+    "options": [
+      "Bilimlar hajmi, bilimlar tuzilishi, professional fikrlash uslubi, vaqt omili, ish uslubini belgilash, boshqaruv qarorlarini qabul qilish ko’nikmalari",
+      "Kafedralarda ish yuritish holati, o’qituvchilarning darslarni vaqtida o’tishlari, talabalarning darslarga kechiktirmasligi",
+      "O’quv yuklanmalarni to’g’ri taqsimlanganligi, professor-o’qituvchilarning tashqi ko’rinishlari, talabalarning odob-axloqi",
+      "Ta’lim menejmenti tizimi"
+    ],
+    "correct": "Bilimlar hajmi, bilimlar tuzilishi, professional fikrlash uslubi, vaqt omili, ish uslubini belgilash, boshqaruv qarorlarini qabul qilish ko’nikmalari"
+  },
+  {
+    "question": "O’zbekistonda ta’limni isloh qilishning bosh yo’nalishlaridan biri nima hisoblanadi?",
+    "options": [
+      "Ta’lim sifatini oshirish",
+      "Ta’limning davomiyligini uzaytirish",
+      "Haftalik dars soatlarini qisqartirish",
+      "Ta’lim monitoringini kuchaytirish"
+    ],
+    "correct": "Ta’lim sifatini oshirish"
+  },
+  {
+    "question": "“Modernizatsiya” nima?",
+    "options": [
+      "zamonaviy-lashtirish, takomillash-tirish",
+      "yangilik kiritish",
+      "mukammal ta`mirlash",
+      "qayta qurish"
+    ],
+    "correct": "zamonaviy-lashtirish, takomillash-tirish"
+  },
+  {
+    "question": "“Innovatsiya” nima?",
+    "options": [
+      "yangilikni yaratib uni ishga kiritish",
+      "amalda yangiliklarni kiritish jarayoni",
+      "ijod ahli sa`y-harakatlari tufayli yaratilgan yangiliklar",
+      "esdan chiqib ketgan g`oyalarning yangicha talqini"
+    ],
+    "correct": "yangilikni yaratib uni ishga kiritish"
+  },
+  {
+    "question": "“Ta`limdagi innovatsiya” nimani bildiradi?",
+    "options": [
+      "bu mavjud ta`lim-tarbiya tizimiga yangilik kiritish orqali uni isloh qilish, takomillashtirishdir",
+      "bu mavjud ta`lim-tarbiya tizimini zamonaviy-lashtirish orqali uni isloh qilish, takomillashtirishdir",
+      "bu mavjud ta`lim-tarbiya tizimini qayta jihozlash orqali uni isloh qilish, takomillashtirishdir",
+      "bu mavjud ta`lim-tarbiya tizimini mukammallashtirishdir"
+    ],
+    "correct": "bu mavjud ta`lim-tarbiya tizimiga yangilik kiritish orqali uni isloh qilish, takomillashtirishdir"
+  },
+  {
+    "question": "Innovatsiyalar-ning qanday turlari mavjud?",
+    "options": [
+      "fan-texnika sohasida; ta`lim tizimida yoki jarayonida; xizmatlar sohasida; tashkiliy-boshqaruv tizimida",
+      "sanoat sohasida; ishlab chiqarish jarayonida; xizmatlar sohasida; tashkiliy-boshqaruv tizimida",
+      "mahsulot ko`rinishida va jarayonlar shaklida",
+      "fan-texnika sohasida va ta`lim tizimida yoki jarayonida"
+    ],
+    "correct": "fan-texnika sohasida; ta`lim tizimida yoki jarayonida; xizmatlar sohasida; tashkiliy-boshqaruv tizimida"
+  },
+  {
+    "question": "Modul nima?",
+    "options": [
+      "bu muayyan vazifa bajaruvchi tarmoq bo`lib, unda ta`lim mazmuni va uni o`zlashtirish texnologiyasi mujassamla-nadi",
+      "malaka oshirish va qayta tayorlash tizimida o`tiladigan fanlar modul deb nomlanadi",
+      "o`quv dasturlardagi ixtisoslik fanlarining o`zaro bog`langan va bir-birini to`ldiradigan fanlar majmuasi",
+      "o`qituvchi tomonidan talabalarning mustaqil ishlarini tashkil etish va ularni baholash tizimi"
+    ],
+    "correct": "bu muayyan vazifa bajaruvchi tarmoq bo`lib, unda ta`lim mazmuni va uni o`zlashtirish texnologiyasi mujassamla-nadi"
+  },
+  {
+    "question": "Modulning tarkibiga nimalar kiradi?",
+    "options": [
+      "maqsadli harakat dasturi, axborot banki va didaktik maqsadga erishishni ta`minlaydigan metodik yo`riqnoma",
+      "maqsadli harakat dasturi va axborot banki",
+      "didaktik maqsadga erishishni ta`minlaydigan metodik yo`riqnoma va axborot banki",
+      "maqsadli harakat dasturi; axborot banki va o`qituvchining vazifalari"
+    ],
+    "correct": "maqsadli harakat dasturi, axborot banki va didaktik maqsadga erishishni ta`minlaydigan metodik yo`riqnoma"
+  },
+  {
+    "question": "Modulli ta`lim texnologiyasi qanday imkoniyat yaratadi?",
+    "options": [
+      "individual ta`lim uchun keng imkoniyat ochib beradi",
+      "nogironlarning ta`lim olishi uchun keng imkoniyat ochib beradi",
+      "talaba va o`qituvchining o`zaro hamkorligini kuchaytiradi",
+      "guruhli ta`lim uchun keng imkoniyat ochib beradi"
+    ],
+    "correct": "individual ta`lim uchun keng imkoniyat ochib beradi"
+  },
+  {
+    "question": "Modulli elektron majmua nimalardan iborat?",
+    "options": [
+      "sillabus, keys-stadi, tarqatma va boshqa mateliallar",
+      "annotatsia, ma`ruza matnlari va taqdimotlar",
+      "keys-stadi,, qisqacha konspekt, pedtexno-logiya",
+      "sillabus, elektron taqdimot va adabiyotlar ro`yxati"
+    ],
+    "correct": "sillabus, keys-stadi, tarqatma va boshqa mateliallar"
+  },
+  {
+    "question": "Sillabus nima?",
+    "options": [
+      "lot. syllabus – (katalog, ro`yxat) fan dasturi bo`lib, tarkiban: fanning mazmuni, maqsadi, mavzular, maslahat, hamkorlik, baholashdan iborat",
+      "ing. syllabus – (kuchli harakat) fanga yo`riqnoma bo`lib, tarkiban: dastur, ma`ruz va amaliy mashg`ulotlar mavzulardan iborat",
+      "rus. силлабус – (rivojlanti-ruvchi) fanga qoshimcha bo`lib, tarkiban: dastur, ma`ruz va amaliy mashg`ulotlar mavzulardan iborat",
+      "lot. syllabus – (katalog, ro`yxat) fan dasturini takomillashgan va zamonaviylashtirilgan shaklidir"
+    ],
+    "correct": "lot. syllabus – (katalog, ro`yxat) fan dasturi bo`lib, tarkiban: fanning mazmuni, maqsadi, mavzular, maslahat, hamkorlik, baholashdan iborat"
+  },
+  {
+    "question": "O`qituvchining innovatsion qiyofasini belgilovchi fazilatlariga nimalar kiradi?",
+    "options": [
+      "yaratuvchanlik, akmeologik, kreativlik, refleksivlik",
+      "konservatorlik, kasbiy mahsuldorlik, ijodiy individuallik, oz-o`zini bilish",
+      "yaratuv-chanlik, akmeologik,kreativlik, tashabbus-sizlik",
+      "kasbiy mahsuldorlik, ijodiy individuallik, oz-o`zini bilish, loqaytlik"
+    ],
+    "correct": "yaratuvchanlik, akmeologik, kreativlik, refleksivlik"
+  },
+  {
+    "question": "Innovatsion o`qitish metodlariga nimalar kiradi?",
+    "options": [
+      "keys-stadi, sinkvey, insert, FSMU, bumerang, idrok xaritasi",
+      "amaliyotni samarali o`tish va mustaqil ishlarini ijodkorlik bilan bajarish",
+      "ma`ruza, seminar, laboratoriya mashg`ulotlari",
+      "muammoli va binar ma`ruza, trening va master klass, onlain ma`ruza"
+    ],
+    "correct": "keys-stadi, sinkvey, insert, FSMU, bumerang, idrok xaritasi"
+  },
+  {
+    "question": "Pedagogikaning asosiy tushunchalariga kiradi:",
+    "options": [
+      "tarbiya, o`qitish, rivojlantirish, ma`lumot;",
+      "ta`lim, tarbiya, o`qish, rivojlantirish, ma`lumot;",
+      "rivojlantirish, ta`lim, tarbiya, shakllantirish;",
+      "tarbiya, o’qitish, ta’lim, o’qish, ma’lumot"
+    ],
+    "correct": "tarbiya, o`qitish, rivojlantirish, ma`lumot;"
+  },
+  {
+    "question": "Umumiy pedagogika o`rganadi:",
+    "options": [
+      "ta`lim – tarbiyaning asosiy qonuniyatlarini;",
+      "o`quvchilar xulq – atvorini;",
+      "ta`lim berishning umumiy qonuniyatlarini;",
+      "nuqsonli bolalarni o`qitib tarbiyalash;"
+    ],
+    "correct": "ta`lim – tarbiyaning asosiy qonuniyatlarini;"
+  },
+  {
+    "question": "Yosh pedagogikasi o`rganadi:",
+    "options": [
+      "o`quvchilarni turli yosh guruhlarida tarbiyalashning o`ziga xos xususiyatlarini;",
+      "o`quvchilar xulq – atvorini;",
+      "nuqsonli bolalarni o`qitib tarbiyalash;",
+      "ta`lim – tarbiya berishning asosiy qonuniyatlarini;"
+    ],
+    "correct": "o`quvchilarni turli yosh guruhlarida tarbiyalashning o`ziga xos xususiyatlarini;"
+  },
+  {
+    "question": "Pedagogika tarixi o`rganadi:",
+    "options": [
+      "tarixiy davrlarda tarbiyaning taraqqiyoti va pedagogik g’oyalarini;",
+      "tarixiy davrlarda pedagogika g’oyalarini;",
+      "muayyan davrni;",
+      "nuqsonli bolalarni o`qitib tarbiyalash;"
+    ],
+    "correct": "tarixiy davrlarda tarbiyaning taraqqiyoti va pedagogik g’oyalarini;"
+  },
+  {
+    "question": "Metodika o`rganadi:",
+    "options": [
+      "o`quvchilarni turli yoshlarda o`qitishni.",
+      "nuqsonli bolalarni o`qitib tarbiyalash;",
+      "nuqsonli bolalarni o`qitib tarbiyalash;",
+      "muayyan o`quv predmetini o`qitishni;"
+    ],
+    "correct": "o`quvchilarni turli yoshlarda o`qitishni."
+  },
+  {
+    "question": "SHaxsni rivojlanishiga ta`sir qiluvchi omillarni belgilang.",
+    "options": [
+      "muhit, ta`lim, tarbiya, shaxs faolligi;",
+      "tarbiya jarayoni, tabiat, o`yinlar, ta`lim;",
+      "ta`lim, muhit, o`yinlar, o`qitish;",
+      "imkoniyat, rivojlanish, tarbiya, ta`lim;"
+    ],
+    "correct": "muhit, ta`lim, tarbiya, shaxs faolligi;"
+  },
+  {
+    "question": "Tarbiyaning asosiy yo`nalishlarining tarkibiy qismlariga nimalar kiradi?",
+    "options": [
+      "aqliy, axloqiy mafkuraviy, estetik, huquqiy, iqtisodiy, ekologik, mehnat, kasb – kor, diniy, nafosat;",
+      "aqliy, estetik, ilmiy, uyatchanlik;",
+      "barkamol, tarixiy, ilmiy, ijtimoiy;",
+      "iqtisodiy, baynalminal, ekstremistik;"
+    ],
+    "correct": "aqliy, axloqiy mafkuraviy, estetik, huquqiy, iqtisodiy, ekologik, mehnat, kasb – kor, diniy, nafosat;"
+  },
+  {
+    "question": "Insonning voqelikdagi, san`atdagi, tabiatdagi, kishilarning ijtimoiy va mehnat munosabatlaridagi, turmushdagi go`zallikni idrok qilishi.",
+    "options": [
+      "estetik tarbiya",
+      "mehnat tarbiyasi",
+      "jismoniy tarbiya",
+      "axloqiy tarbiya"
+    ],
+    "correct": "estetik tarbiya"
+  },
+  {
+    "question": "“Buyuk didaktika” asarining muallifini toping.",
+    "options": [
+      "Yan Amos Komenskiy",
+      "Ibn Sino",
+      "Beruniy",
+      "K.D.Ushinskiy"
+    ],
+    "correct": "Yan Amos Komenskiy"
+  },
+  {
+    "question": "Ijtimoiy axloqni tarkib toptirish va o`quvchilar faoliyatini yo`lga qo`yish usullariga nima kiradi?",
+    "options": [
+      "o`rgatish, ibrat-namuna, ishontirish, o`yin, musobaqalar;",
+      "jazolash, ibrat-namuna, o`rgatish;",
+      "talab etish, ishontirish, namuna;",
+      "musobaqa, o`yin, jamoatchilik fikri;"
+    ],
+    "correct": "o`rgatish, ibrat-namuna, ishontirish, o`yin, musobaqalar;"
+  },
+  {
+    "question": "Hadis ilmida musulmonlarning etakchisi:",
+    "options": [
+      "Al – Buxoriy.",
+      "Navoiy;",
+      "Al – Xorazmiy;",
+      "SHeroziy;"
+    ],
+    "correct": "Al – Buxoriy."
+  },
+  {
+    "question": "Insonning keng ma`noda ichki va tashqi omillar ta`sirida shakllanish jarayoniga nima deyiladi?",
+    "options": [
+      "inson kamoloti;",
+      "tarbiyalash;",
+      "ma`lumot olish;",
+      "o`qitish;"
+    ],
+    "correct": "inson kamoloti;"
+  },
+  {
+    "question": "Insonning hayot yo`li davomida rivojlanishining o`ziga xos shakli bo`lib, maxsus olib boriladigan tarbiyaviy ta`sir natijasiga nima deyiladi?",
+    "options": [
+      "Insonning shakllanishi;",
+      "o`qitish;",
+      "tarbiyalash;",
+      "inson kamoloti;"
+    ],
+    "correct": "Insonning shakllanishi;"
+  },
+  {
+    "question": "Pedagogika so`zining yunoncha ma`nosini ayting.",
+    "options": [
+      "«bola» va «etaklash»",
+      "o`rgatish",
+      "tushuntirish",
+      "bolani tarbiyalash"
+    ],
+    "correct": "«bola» va «etaklash»"
+  },
+  {
+    "question": "Pedagogikaning ob`ektiga nima kiradi?",
+    "options": [
+      "o`quvchilar",
+      "qariyalar",
+      "nogironlar",
+      "yoshlar"
+    ],
+    "correct": "o`quvchilar"
+  },
+  {
+    "question": "Pedagogikaning predmetiga nima kiradi?",
+    "options": [
+      "o`quvchilarga berilayotgan ta`lim – tarbiya nazariyasi va amaliyoti",
+      "o`quvchilarga ta`lim berish",
+      "o`quvchilarga tarbiya berish",
+      "talabalar orasida suhbat o`tkazish"
+    ],
+    "correct": "o`quvchilarga berilayotgan ta`lim – tarbiya nazariyasi va amaliyoti"
+  },
+  {
+    "question": "Gapni to`ldiring. Fan sifatida pedagogika ... o`rganadi.",
+    "options": [
+      "pedagogik jarayonning tashkil etilishi va qonun qoidalarini",
+      "o`sib borayotgan o`quvchining tarbiyasini o`rganadi",
+      "barcha yoshlar guruhi bilan tarbiyaviy ishlar, kollej, maktablar, bolalar bog’chalarida o`quv tarbiya ishlarining texnologiyasi va tashkil etilishini",
+      "o`sib borayotgan avlodlarning ta`lim – tarbiyasini"
+    ],
+    "correct": "pedagogik jarayonning tashkil etilishi va qonun qoidalarini"
+  },
+  {
+    "question": "Ta`rifni to`ldiring: YA. A. Komenskiyning didaktik ta`lim sistemasi quyidagi printsiplardan tuzilgan: sistemalilik, o`zlashtirilgan bilimlarning mustahkamligi, ketma- ketlik, ... .",
+    "options": [
+      "ko`rgazmalilik,",
+      "kasbga yo`nalganlik",
+      "ilmiylik",
+      "optimallik"
+    ],
+    "correct": "ko`rgazmalilik,"
+  },
+  {
+    "question": "Mutaxassisliklar yo`nalishi bo`yicha fundamental va amaliy bilim beradigan, ta`lim muddati kamida to`rt yil davom etadigan tayanch oliy ta`lim bosqichi hisoblanadi?",
+    "options": [
+      "bakalavriat",
+      "gimnaziya",
+      "doktorantura",
+      "magistratura"
+    ],
+    "correct": "bakalavriat"
+  },
+  {
+    "question": "Kadrlar tayyorlashning milliy modeli nimadan iborat?",
+    "options": [
+      "shaxs, davlat va jamiyat, uzluksiz ta`lim, fan, ishlab chiqarish",
+      "maktab, jamoatchilik, ishlab chiqarish, san`at, adabiyot",
+      "boshlang’ich ta`lim, davlat, ishlab chiqarish, san`at, adabiyot,",
+      "talaba, o`qituvchi, san`at, fan, adabiyot"
+    ],
+    "correct": "shaxs, davlat va jamiyat, uzluksiz ta`lim, fan, ishlab chiqarish"
+  },
+  {
+    "question": "«Madrasa» so`zining ma`nosini aniqlang.",
+    "options": [
+      "dars o`qitiladigan joy",
+      "sig’inadigan joy",
+      "ziyorat qiladigan joy",
+      "namoz o`qiydigan joy"
+    ],
+    "correct": "dars o`qitiladigan joy"
+  },
+  {
+    "question": "Психик жараёнларни аниқланг? …",
+    "options": [
+      "Сезги, идрок тафаккур, хаёл, хотира",
+      "Кайфият, руҳланиш, эҳтирос",
+      "Темперамент, характер, қобилият",
+      "Ҳиссиёт, психик ҳолат, диққат"
+    ],
+    "correct": "Сезги, идрок тафаккур, хаёл, хотира"
+  },
+  {
+    "question": "Психик ҳолатларни аниқланг?",
+    "options": [
+      "Кайфият, руҳланиш, эҳтирос",
+      "Темперамент, характер, қобилият",
+      "Ҳиссиёт, психик ҳолат, диққат",
+      "Ўз-ўзини, сиртдан кузатиш"
+    ],
+    "correct": "Кайфият, руҳланиш, эҳтирос"
+  },
+  {
+    "question": "Психик ҳолатларни аниқланг?",
+    "options": [
+      "Ўз-ўзини сиртдан",
+      "Ўз-ўзини ичдан",
+      "Ўз-ўзини яқиндан",
+      "Ҳужжатлар асосида"
+    ],
+    "correct": "Ўз-ўзини сиртдан"
+  },
+  {
+    "question": "Эксперимент методининг турлари қайсилар",
+    "options": [
+      "Табиий ва лаборато-рия",
+      "Дала шароитида",
+      "аборато-рияда",
+      "Стандарт  лаборато-рия шароитида"
+    ],
+    "correct": "Табиий ва лаборато-рия"
+  },
+  {
+    "question": "Табиий экперимент биринчи марта қайси олим томнидан қўлланилган? - ...",
+    "options": [
+      "1910 йилда А.Ф.Лазурский",
+      "1920 йилда В.М.Бехтерев",
+      "1950 йилда С.П.Боткин",
+      "1960 йилда С.С.Корсаков"
+    ],
+    "correct": "1910 йилда А.Ф.Лазурский"
+  },
+  {
+    "question": "Метод деб нимага айтилади?",
+    "options": [
+      "Психикани ўрганиш усуллари ва йўллари йиғиндиси",
+      "Кайфият, руҳланиш, эҳтирос",
+      "Темперамент, характер, қобилият",
+      "Ҳиссиёт, психик ҳолат, диққат"
+    ],
+    "correct": "Психикани ўрганиш усуллари ва йўллари йиғиндиси"
+  },
+  {
+    "question": "... – шахсдаги шундай психологик, субъектив муносабатлар мажмуики, улар унинг борлиққа, одамларга, предметли фаолиятга ҳамда ўз-ўзига муносабатини ифодалайди. Бу таъриф",
+    "options": [],
+    "correct": null
+  },
+  {
+    "question": "шахснинг қайси хусусиятига тегишли?",
+    "options": [
+      "характер",
+      "темперамент",
+      "қобилиятлар",
+      "Хулқ мотивацияси"
+    ],
+    "correct": "характер"
+  },
+  {
+    "question": "“Жон тўғрисида” асари муаллифи ким?",
+    "options": [
+      "Арасту",
+      "Афлотун",
+      "Суқрот",
+      "Гераклит"
+    ],
+    "correct": "Арасту"
+  },
+  {
+    "question": "“Жуда ғайратли, ишга жуда эҳтирос билан берилиш қобилиятига эга бўлган, тез ва шиддатли, қизғин эмоционал “портлаш” ва кайфиятнинг кескин ўзгаришларига мойил, илдам ҳаракат қиладиган киши”. Бу таъриф темпераментнинг қайси типига тегишли?",
+    "options": [
+      "холерик",
+      "сангвиник",
+      "меланхолик",
+      "флегматик"
+    ],
+    "correct": "холерик"
+  },
+  {
+    "question": "“Сезиларли психик активликка эга бўлган, атрофда бўлаётган воқеаларга ўз муносабатини билдирувчи, таъсиротларини ҳа деб ўзгартиришга интилувчи, муваффақиятсизликлар ва кўнгилсизликларни нисбатан енгил ўтказиб юборувчи, жонли, ҳаракатчан, ифодали мимикаси ва ҳаракатлари бўлган киши”. Бу таъриф темпераментнинг қайси типига тегишли?",
+    "options": [
+      "сангвиник",
+      "меланхолик",
+      "флегматик",
+      "холерик"
+    ],
+    "correct": "сангвиник"
+  },
+  {
+    "question": "“Таъсирчан, чуқур кечинмали, гап кўтара олмайдиган, аммо атрофдаги воқеаларга унчалик эътибор бермайдиган, секин гапирадиган, ҳиссиётлари секин пайдо бўладиган киши”. Бу таъриф темпераментнинг қайси типига тегишли?",
+    "options": [
+      "меланхолик",
+      "флегматик",
+      "сангвиник",
+      "холерик"
+    ],
+    "correct": "меланхолик"
+  },
+  {
+    "question": "“Юраги кенг, барқарор интилишларга ва кайфиятларга, доимий ва чуқур ҳис-туйғуларга, ҳаракатлари ва нутқи бир хил маромда бўлган руҳий ҳолати ташқи томондан ифода этилмайдиган киши”. Бу таъриф темпераментнинг қайси типига тегишли?",
+    "options": [
+      "флегматик",
+      "меланхолик",
+      "сангвиник",
+      "холерик"
+    ],
+    "correct": "флегматик"
+  },
+  {
+    "question": "А.Ухтомскийнинг доминанта принципи қайси психик жараёнга тегишли?",
+    "options": [
+      "диққат",
+      "сезгилар",
+      "тафаккур",
+      "хотира"
+    ],
+    "correct": "диққат"
+  },
+  {
+    "question": "Ақлий ҳаракат турлари қайси қаторда тўғри кўрсатилган?",
+    "options": [
+      "перцептив, мнемик, фикрлаш фаолияти, имажитив",
+      "перцептив, ташқи, ички",
+      "мнемик, экстериоризация, фикрлаш фаолияти, перцептив, меҳнат",
+      "имажитив, экстериоризация, ўйин, меҳнат"
+    ],
+    "correct": "перцептив, мнемик, фикрлаш фаолияти, имажитив"
+  },
+  {
+    "question": "Акмеология нимани ўрганади?",
+    "options": [
+      "инсон тараққиётининг қонуниятлари ва механизмларини, ҳаёт фаолиятининг турли босқичларида ўзидаги энг кучли қобилиятларини намоён қилишининг комплекс масалаларини ўрганади",
+      "психик ҳодисаларни",
+      "инсон руҳиятини",
+      "психологик қонуниятлар ва механизмларни"
+    ],
+    "correct": "инсон тараққиётининг қонуниятлари ва механизмларини, ҳаёт фаолиятининг турли босқичларида ўзидаги энг кучли қобилиятларини намоён қилишининг комплекс масалаларини ўрганади"
+  },
+  {
+    "question": "Акмеология тушунчаси фанга ким томонидан киритилган?",
+    "options": [
+      "рус олими Н.Рибников",
+      "рус олими Б.Ананьев",
+      "швейцариялик психолог Ж.Пиаже",
+      "француз психологи П.Жане"
+    ],
+    "correct": "рус олими Н.Рибников"
+  },
+  {
+    "question": "Акселерацияга оид назариялар қайси қаторда тўғри кўрсатилган?",
+    "options": [
+      "гелеоген, гетерозия, урбанизация, нутритив, нурланиш",
+      "биогенетик, нутритив, гитирозия",
+      "социогенетик, биогенетик, психогенетик",
+      "психогенетик, социогенетик, нурланиш"
+    ],
+    "correct": "гелеоген, гетерозия, урбанизация, нутритив, нурланиш"
+  },
+  {
+    "question": "Америкалик психолог Э.Эриксон инсон умрини қайси даврларга бўлади?",
+    "options": [
+      "гўдаклик, илк болалик, ўйин ёши, мактаб ёши, ўспиринлик, ёшлик, етуклик, қарилик",
+      "чақалоқлик, эмизиклик, болалик, ўсмирлик, ўспиринлик, ёшлик, етуклик, қарилик",
+      "болалик, ўсмирлик, ўспиринлик, ёшлик, етуклик, қарилик",
+      "болалик, ўспиринлик, ёшлик, етуклик, қарилик"
+    ],
+    "correct": "гўдаклик, илк болалик, ўйин ёши, мактаб ёши, ўспиринлик, ёшлик, етуклик, қарилик"
+  },
+  {
+    "question": "Америкалик психолог Э.Эриксон инсон умрини нечта даврга ажратиб кўрсатади?",
+    "options": [
+      "8 та",
+      "10 та",
+      "9 та",
+      "7 та"
+    ],
+    "correct": "8 та"
+  },
+  {
+    "question": "Бир вақтнинг ўзида диққатнинг бир неча объектларга ёки фаолиятга қарата олиш имконияти. Бу таъриф диққатнинг қайси хусусиятига тегишли?",
+    "options": [
+      "тақсимланиши",
+      "барқарорлиги",
+      "кўчиши",
+      "кўлами"
+    ],
+    "correct": "тақсимланиши"
+  },
+  {
+    "question": "Бир вақтнинг ўзида жуда катта ҳажмдаги маълумотларни эсда олиб қолиш, эсда сақлаш, эсга тушириш хотираси. Бу таъриф хотиранинг қайси турига тегишли?",
+    "options": [
+      "феноменал хотира",
+      "узоқ муддатли хотира",
+      "сўз-мантиқий хотира",
+      "қисқа муддатли хотира"
+    ],
+    "correct": "феноменал хотира"
+  },
+  {
+    "question": "Биринчи экспериментал лабораторияга қачон ва ким томонидан асос солинган?",
+    "options": [
+      "1879 йилда немис олими В.Вундт",
+      "1905 йилда француз психологи А.Бине",
+      "1800 йилда француз психологи П.Жане",
+      "1920 йилда швейцариялик психолог Ж.Пиаже"
+    ],
+    "correct": "1879 йилда немис олими В.Вундт"
+  },
+  {
+    "question": "Галлюцинация нима?",
+    "options": [
+      "яққол воқеликдаги нарса ва ҳодисаларнинг тана аъзоларининг қабул қилиш анализаторларига бевосита таъсир этмасдан инсон онгида турли образларнинг хаёлан пайдо бўлишидан иборат идрок психопатологик ҳодиса",
+      "инсон томонидан вақтни идрок этиш",
+      "шахснинг эҳтиёжи, мотивацияси, қизиқишлари ва интилишига мос вақт бирлигини идрок этиш",
+      "идрокнинг муайян шаклларга ажратилиб тадқиқ қилиниши"
+    ],
+    "correct": "яққол воқеликдаги нарса ва ҳодисаларнинг тана аъзоларининг қабул қилиш анализаторларига бевосита таъсир этмасдан инсон онгида турли образларнинг хаёлан пайдо бўлишидан иборат идрок психопатологик ҳодиса"
+  },
+  {
+    "question": "Диққат қонунлари нечта?",
+    "options": [
+      "4 та",
+      "3 та",
+      "5 та",
+      "6 та"
+    ],
+    "correct": "4 та"
+  },
+  {
+    "question": "Диққат қонунлари…",
+    "options": [
+      "контраст, қайтарув, янгилик, оммавий таъсирланиш қонуни",
+      "контраст, қайтарув, ассоциатив қонун",
+      "оммавий таъсирланиш, қайтарув, илгариги  билимлар қонуни",
+      "қизиқиш, контраст, илгариги билимлар қонуни, қайтарув"
+    ],
+    "correct": "контраст, қайтарув, янгилик, оммавий таъсирланиш қонуни"
+  },
+  {
+    "question": "Диққат турлари қайси қаторда тўғри берилган?",
+    "options": [
+      "ихтиёрий, ихтиёрсиз, ихтиёрийдан сўнгги диққат",
+      "ихтиёрий, ҳаракат, ихтиёрсиз",
+      "ихтиёрсиз, эмоционал, ҳаракат",
+      "ихтиёрсиз, ихтиёрий, сўз-мантиқий"
+    ],
+    "correct": "ихтиёрий, ихтиёрсиз, ихтиёрийдан сўнгги диққат"
+  },
+  {
+    "question": "Диққатнинг барқарорлиги бу...",
+    "options": [
+      "диққатни узоқ вақт бир объектга муттасил, кучли қарата олишдан иборат ижобий хусусияти",
+      "диққатни узоқ вақт бир объектга тўплай олмаслик",
+      "диққатни бир вақтнинг ўзида бир нечта объектга қаратилиши",
+      "бир вақтнинг ўзида диққат томонидан қамраб олинадиган объектлар сони"
+    ],
+    "correct": "диққатни узоқ вақт бир объектга муттасил, кучли қарата олишдан иборат ижобий хусусияти"
+  },
+  {
+    "question": "Диққатнинг ижобий хусусиятларини топинг.",
+    "options": [
+      "барқарорлиги, кўчиши, кўлами, ҳажми, тақсимланиши",
+      "йўналганлиги, тўпланиши",
+      "барқарорлиги, паришонхотирлик",
+      "тўпланиши, ҳаракатчанлиги, паришонхотирлик"
+    ],
+    "correct": "барқарорлиги, кўчиши, кўлами, ҳажми, тақсимланиши"
+  },
+  {
+    "question": "Диққатнинг индукция қонунини фанга ким киритган?",
+    "options": [
+      "И.Павлов",
+      "А.Ухтомский",
+      "И.Сеченов",
+      "С.Боткин"
+    ],
+    "correct": "И.Павлов"
+  },
+  {
+    "question": "Диққатнинг кўчиши бу...",
+    "options": [
+      "фаолият жараёнида диққатнинг онгли равишда бир объектдан иккинчи объектга кўчирилиши",
+      "диққатни узоқ вақт бир объект устида тўпланиши",
+      "бир вақтнинг ўзида диққат томонидан қамраб олинадиган объектлар сони",
+      "бир вақтнинг ўзида диққатни бир нечта объектга қаратилиши"
+    ],
+    "correct": "фаолият жараёнида диққатнинг онгли равишда бир объектдан иккинчи объектга кўчирилиши"
+  },
+  {
+    "question": "Диққатнинг таърифини топинг.",
+    "options": [
+      "диққат-психик фаолиятнинг йўналганлиги ва шахс учун маълум аҳамиятга эга бўлган объект устида тўпланишидир",
+      "диққат-шахснинг психик жараёнларидан биридир",
+      "диққат-идрокнинг аниқлиги ва самарадорлигига алоқадор психик жараён",
+      "диққат-онгнинг йўналганлигини тушунтирувчи жараёндир"
+    ],
+    "correct": "диққат-психик фаолиятнинг йўналганлиги ва шахс учун маълум аҳамиятга эга бўлган объект устида тўпланишидир"
+  },
+  {
+    "question": "Ёш даврларини табақалаш назариялари қайсилар?",
+    "options": [
+      "биогенетик, социогенетик, психогенетик",
+      "социогенетик, гелиоген",
+      "биогенетик, гетерозия, нутритив",
+      "урбонизация, нурланиш"
+    ],
+    "correct": "биогенетик, социогенетик, психогенетик"
+  },
+  {
+    "question": "Ж.Пиаже интеллектнинг ривожланишини неча босқичга ажратади?",
+    "options": [
+      "3 та",
+      "2 та",
+      "5 та",
+      "4 та"
+    ],
+    "correct": "3 та"
+  },
+  {
+    "question": "И.Павловнинг нерв жараёнларининг индукцияси қонуни қайси психик жараёнга тегишли?",
+    "options": [
+      "диққат",
+      "хотира",
+      "тафаккур",
+      "хаёл"
+    ],
+    "correct": "диққат"
+  },
+  {
+    "question": "Идрок константлигининг ҳақиқий манбаини топинг",
+    "options": [
+      "перцептив система",
+      "предмелилик",
+      "идрок",
+      "анализатор"
+    ],
+    "correct": "перцептив система"
+  },
+  {
+    "question": "Идрок қонунлари қайси қаторда тўғри кўрсатилган?",
+    "options": [
+      "фигура ва фоннинг илгариги билимларга боғлиқлиги  қонуни, идрокнинг константлиги, кутишлар ва тахминларни идрокка таъсири қонуни, ўзгармас маълумотнинг идрок қилинмаслиги қонуни, англанганлик қонуни, тахминларни текшириш жараёнида идрок қилиш қонуни",
+      "фигура ва фоннинг илгариги билимларга боғлиқлиги, контраст, қайтарув, оммавий таъсирланиш",
+      "идрокнинг константлиги, тахминларнинг идрокка таъсири қонуни, қайтарув, контраст",
+      "тахминларни текшириш жараёнида идрок қилиш қонуни,  идрокнинг константлиги"
+    ],
+    "correct": "фигура ва фоннинг илгариги билимларга боғлиқлиги  қонуни, идрокнинг константлиги, кутишлар ва тахминларни идрокка таъсири қонуни, ўзгармас маълумотнинг идрок қилинмаслиги қонуни, англанганлик қонуни, тахминларни текшириш жараёнида идрок қилиш қонуни"
+  },
+  {
+    "question": "Иллюзия нима?",
+    "options": [
+      "ҳиссий аъзоларимизга бевосита таъсир этиб турган нарса ва ҳодисаларнинг нотўғри, янглиш, хато идрок қилишдан иборат билиш жараёнининг ноёб ҳодисасидир",
+      "қўзғалиш жараёнларининг суст ҳаракати",
+      "биосфера ва ноосферадаги ҳаракатларни идрок қилиш",
+      "фазони идрок қилиш"
+    ],
+    "correct": "ҳиссий аъзоларимизга бевосита таъсир этиб турган нарса ва ҳодисаларнинг нотўғри, янглиш, хато идрок қилишдан иборат билиш жараёнининг ноёб ҳодисасидир"
+  },
+  {
+    "question": "Идрок қонунлари нечтадан иборат?",
+    "options": [
+      "6 та",
+      "10 та",
+      "5 та",
+      "7 та"
+    ],
+    "correct": "6 та"
+  },
+  {
+    "question": "Интериорецептив сезгиларни кўрсатинг",
+    "options": [
+      "органик сезгилар",
+      "мускул-ҳаракат, ҳид билиш, таъм билиш сезгилари",
+      "органик сезгилар, статик сезгилар",
+      "кўриш, эшитиш, таъм билиш"
+    ],
+    "correct": "органик сезгилар"
+  },
+  {
+    "question": "Идрок сўзининг луғавий маъноси...",
+    "options": [
+      "лат.қабул қилиш",
+      "рус. яққол кўриниш",
+      "лат. янглишиш",
+      "франц. ўзига тортиш"
+    ],
+    "correct": "лат.қабул қилиш"
+  },
+  {
+    "question": "Идрок феноменлари қайсилар?",
+    "options": [
+      "галлюцинация, иллюзия, аттракция, яққол кўриниш",
+      "галлюцинация, онгсизлик, адаптация",
+      "агглютинация, сенсибилизация, адаптация",
+      "гиперболизация, галлюцинация, адаптация"
+    ],
+    "correct": "галлюцинация, иллюзия, аттракция, яққол кўриниш"
+  },
+  {
+    "question": "Интериоризация- ...",
+    "options": [
+      "ички психик фаолиятнинг ташқи амалий фаолиятдан келиб чиқиши, ташқи ҳаракатларнинг ички ҳаракатларга, тушунчаларга айланиш жараёни",
+      "фаолият ва уни ташкил этувчи предметли ҳаракат айнан нималарга йўналтирилганлиги",
+      "ақлий ва жисмоний ҳаракатлар мужассамлиги",
+      "Ижодий уйғониш пайтида амалга ошириладиган мавҳум фикрлаш фаолияти"
+    ],
+    "correct": "ички психик фаолиятнинг ташқи амалий фаолиятдан келиб чиқиши, ташқи ҳаракатларнинг ички ҳаракатларга, тушунчаларга айланиш жараёни"
+  },
+  {
+    "question": "Идрок хусусиятларини кўрсатинг",
+    "options": [
+      "предметлилик, яхлитлилик, структуралилик, барқарорлик, англанилганлик, константлиги",
+      "жадаллиги, ҳажми, константлиги",
+      "кўлами, кўчиши, жадаллиги",
+      "барқарорлиги, тақсимланиши, кўлами"
+    ],
+    "correct": "предметлилик, яхлитлилик, структуралилик, барқарорлик, англанилганлик, константлиги"
+  },
+  {
+    "question": "Идрок этиш анализаторларига нималар киради?",
+    "options": [
+      "кўриш, эшитиш, таъм билиш",
+      "статик сезгилар",
+      "органик сезгилар",
+      "ҳаракат сезгилари"
+    ],
+    "correct": "кўриш, эшитиш, таъм билиш"
+  },
+  {
+    "question": "Идрок этиш жараёнида идрокнинг мазмунини ўзгартирадиган ҳолатлар",
+    "options": [
+      "ҳис-ҳаяжон",
+      "лоқайдлик",
+      "қизиқувчанлик",
+      "масъулият"
+    ],
+    "correct": "ҳис-ҳаяжон"
+  },
+  {
+    "question": "Идрокнинг қайси хусусияти ҳатти-ҳаракатни бошқаришда алоҳида рол ўйнайди?",
+    "options": [
+      "предметлилик",
+      "структуравийлик",
+      "яхлитлилик",
+      "барқарорлик"
+    ],
+    "correct": "предметлилик"
+  },
+  {
+    "question": "Идрокнинг киши психик ҳаёти мазмунига, унинг шахсига хос хусусиятларга боғлиқлиги нима дейилади?",
+    "options": [
+      "апперцепция",
+      "инвариантлилик",
+      "перцептив система",
+      "структуравийлик"
+    ],
+    "correct": "апперцепция"
+  },
+  {
+    "question": "Идрокнинг объективлаштириш ҳодисаси нима?",
+    "options": [
+      "ташқи дунёдан олинадиган ахборотнинг ўша дунёга мансублиги",
+      "идрокнинг белгиси сифатида ҳатти-ҳаракатни бошқариш",
+      "сезги аъзоларига таъсир қиладиган нарсанинг айрим хусусиятлари",
+      "айнан ўхшаш образларни ҳосил қилиш қобилияти"
+    ],
+    "correct": "ташқи дунёдан олинадиган ахборотнинг ўша дунёга мансублиги"
+  },
+  {
+    "question": "Идрокнинг таърифини кўрсатинг",
+    "options": [
+      "нарсалар ёки ҳодисаларнинг сезги аъзоларига бевосита таъсир қилиш жараёнида киши онгида акс этиши",
+      "инсон онгининг билиш объектлари ҳисобланмиш нарса ва ҳодисалар ўртасидаги мураккаб боғланишлар",
+      "борлиқни тушуниб, англаб унга онгли муносабат кўрсатиш жараёни",
+      "шахс томонидан борлиқни акс эттириш шакли"
+    ],
+    "correct": "нарсалар ёки ҳодисаларнинг сезги аъзоларига бевосита таъсир қилиш жараёнида киши онгида акс этиши"
+  },
+  {
+    "question": "Педагогик муомала нима?",
+    "options": [
+      "Ўқитувчи ички ва ташқи маданиятдан келиб чиққан ҳолда ўзгалар билан муносабати",
+      "Ўқитувчи нотиқлиги",
+      "Ўқитувчи ҳиссиётларининг номоён бўлиши",
+      "Педагогик коммуникативлик"
+    ],
+    "correct": "Ўқитувчи ички ва ташқи маданиятдан келиб чиққан ҳолда ўзгалар билан муносабати"
+  },
+  {
+    "question": "Педагогик техника нима?",
+    "options": [
+      "Педагогик усуллар йиғиндиси",
+      "Муомиланинг невербал воситалари",
+      "Нутқ техникаси",
+      "Тарбиянинг асосий воситалари"
+    ],
+    "correct": "Педагогик усуллар йиғиндиси"
+  },
+  {
+    "question": "Тарбиянинг асосий воситалари",
+    "options": [
+      "Меҳнат. Муомила. ўқиш",
+      "Муомила, сўзлашув, мулоқат",
+      "Ўқиш, билим олиш, ёд олиш",
+      "Меҳнат,  интилиш, ёд олиш"
+    ],
+    "correct": "Меҳнат. Муомила. ўқиш"
+  },
+  {
+    "question": "Ўқитувчининг ўзи ва ўқувчилар фаолиятини ташкил этиш, бошқариш ва назорат этишга қаратилган кўникмалари йиғиндиси нима деб аталади?",
+    "options": [
+      "Педагогик техника",
+      "Педагогик масала",
+      "Педагогик меҳнат",
+      "Педагогик қобилият"
+    ],
+    "correct": "Педагогик техника"
+  },
+  {
+    "question": "Педагогик фаолиятнинг компонентлари",
+    "options": [
+      "Объект, субъект, мақсад, восита",
+      "Мақсад, вазифа",
+      "Объект, субъект",
+      "Метод, усул, восита, натижа"
+    ],
+    "correct": "Объект, субъект, мақсад, восита"
+  },
+  {
+    "question": "Педагогик назорат мезонлари",
+    "options": [
+      "Йўналтирилганлик, оптималлик, фаолият мазмуни бўйича ижодкорлик",
+      "Педагогик меҳнат",
+      "Нутқ техникаси",
+      "Педагогик коммуникативлик"
+    ],
+    "correct": "Йўналтирилганлик, оптималлик, фаолият мазмуни бўйича ижодкорлик"
+  },
+  {
+    "question": "Коммуникативлик нима?",
+    "options": [
+      "Тил топа олиш",
+      "Касбий маҳорат",
+      "Уюшувчанлик",
+      "Ўқитувчи усули"
+    ],
+    "correct": "Тил топа олиш"
+  },
+  {
+    "question": "Педагогик креативлик нима?",
+    "options": [
+      "Ижодкорликка қобилият",
+      "Олдиндан айтиб бериш",
+      "Инсонийлик",
+      "Ўқитувчи ватанпарварлиги"
+    ],
+    "correct": "Ижодкорликка қобилият"
+  },
+  {
+    "question": "Педагогик ҳамкорлик таркибида муҳим ўрин тутувчи объектлар",
+    "options": [
+      "Оила, мактаб, коллеж, университет",
+      "Оила, маҳалла, корхона",
+      "Оила ва мактаб фермер ҳўжалиги",
+      "Мактаб ва ота-онанинг иш жойи"
+    ],
+    "correct": "Оила, мактаб, коллеж, университет"
+  },
+  {
+    "question": "Педагогик маҳоратнинг асосий компонентлари қайсилар?",
+    "options": [
+      "Касбий билим, педагогик техника, педагогик қобилиятлар, педагогик топшириқ",
+      "Объект, субъект",
+      "Мақсад ва объект",
+      "Мақсад, вазифа"
+    ],
+    "correct": "Касбий билим, педагогик техника, педагогик қобилиятлар, педагогик топшириқ"
+  },
+  {
+    "question": "Педагогик фаолиятда перцептив қобилият қандай изоҳланади?",
+    "options": [
+      "Касбий зийраклик",
+      "Ижодкорлик",
+      "Рухий ҳолат .",
+      "Шахсий ва педагогик техника қисми"
+    ],
+    "correct": "Касбий зийраклик"
+  },
+  {
+    "question": "Техника - . . .",
+    "options": [
+      "Усуллар йиғиндиси",
+      "Ишонтириш",
+      "Таъсир этиш",
+      "Қобилият"
+    ],
+    "correct": "Усуллар йиғиндиси"
+  },
+  {
+    "question": "Ўқитувчиларнинг ўқувчилар билан муносабати неча ҳил услубда кўзга ташланади?",
+    "options": [
+      "Ахборот услуб, демократик, либерал",
+      "Демократик, либерал услуб",
+      "Табиий, либерал, демократик",
+      "Табиий, ахборот, либерал"
+    ],
+    "correct": "Ахборот услуб, демократик, либерал"
+  },
+  {
+    "question": "Педагогик меҳнат объекти нима?",
+    "options": [
+      "Инсон",
+      "Ўз-ўзини англаш",
+      "Ўқувчи инсон",
+      "Ақл, хис идрок"
+    ],
+    "correct": "Инсон"
+  },
+  {
+    "question": "Ўз-ўзини бошқариш усулларидан энг муҳимлари",
+    "options": [
+      "Самимийлик, келажакка ишонч",
+      "Ишонч, масъулият",
+      "Инсонпарварлик",
+      "Бурч ва хуқуқ"
+    ],
+    "correct": "Самимийлик, келажакка ишонч"
+  },
+  {
+    "question": "Диктация-. . .",
+    "options": [
+      "Тўлиқ талаффуз қилиш",
+      "Нафас олиш",
+      "Овоз бўғиқлиги",
+      "Ритмика"
+    ],
+    "correct": "Тўлиқ талаффуз қилиш"
+  },
+  {
+    "question": "Хиссий барқарорлик нима?",
+    "options": [
+      "Ўзини бошқариш",
+      "Иродавий таъсирга қобилият",
+      "Олдиндан айтиб бериш",
+      "Ижод қилиш"
+    ],
+    "correct": "Ўзини бошқариш"
+  },
+  {
+    "question": "Педагогика техникага оид кўникмалар неча гуруҳдан иборат ва қайсилар?",
+    "options": [
+      "2та: ўз фаолиятини ташкил этиш ва бошқаришга оид; ўқувчи фаолиятини ташкил этиш ва бошқаришга оид кўникмалар.",
+      "2 та: ташқи қиёфа маданияти; нутқ техникаси",
+      "3 та: ташқи қиёфа; мимика ва пантомимика; нутқ техникаси",
+      "4 та: мимика ва пантомимика; ташқи қиёфа; нутқ техникаси; овоз техникаси."
+    ],
+    "correct": "2та: ўз фаолиятини ташкил этиш ва бошқаришга оид; ўқувчи фаолиятини ташкил этиш ва бошқаришга оид кўникмалар."
+  },
+  {
+    "question": "Педагог ташқи қиёфаси элементларига нималар киради?",
+    "options": [
+      "Эмоционал ҳолатни бошқариш, мимика, пантомимика",
+      "Педагогик муомила",
+      "Пантамимо, визуал алоқа ўрнатиш",
+      "Оптималлик, такесика, паролингвистика"
+    ],
+    "correct": "Эмоционал ҳолатни бошқариш, мимика, пантомимика"
+  },
+  {
+    "question": "Test nima?",
+    "options": [
+      "Standartlashtirilgan savol va topshiriqlardan iborat psixodiagnostik sinov",
+      "imtihon",
+      "Boshqotirma",
+      "rebus"
+    ],
+    "correct": "Standartlashtirilgan savol va topshiriqlardan iborat psixodiagnostik sinov"
+  },
+  {
+    "question": "Test sifatliligini asosiy ko’rsatkichlaridan biri nima  deb ataladi?",
+    "options": [
+      "validlik",
+      "to’g’rilik",
+      "hisob-kitob",
+      "aniqlik"
+    ],
+    "correct": "validlik"
+  },
+  {
+    "question": "Metod deb nimaga aytiladi?",
+    "options": [
+      "Psixikani o’rganish usullari va yo’llari yig’indisi",
+      "Temperament, xarakter, qobiliyat",
+      "Kayfiyat, ruhlanish, ehtiros",
+      "Hissiyot, psixik holat, diqqat"
+    ],
+    "correct": "Psixikani o’rganish usullari va yo’llari yig’indisi"
+  },
+  {
+    "question": "Birinchi marta test tushunchasi kim tomonidan aniqlangan?",
+    "options": [
+      "1890 yilda D.Kettel",
+      "1910 yilda A.F.Lazurskiy",
+      "1901 yilda I.A.Simon",
+      "1780 yilda Dj.Moreno"
+    ],
+    "correct": "1890 yilda D.Kettel"
+  },
+  {
+    "question": "Ilk bor laboratoriya eksperimenti kim tomonidan o’tkazilgan?",
+    "options": [
+      "V.Vunt",
+      "Ebbingauz",
+      "X.Volf",
+      "U.Djemson"
+    ],
+    "correct": "V.Vunt"
+  },
+  {
+    "question": "Kishining aqliy rivojlanish darajasini aniqlaydigan testlarni toping?",
+    "options": [
+      "Intellektual testlar",
+      "Rasmli testlar",
+      "Proektiv testlar",
+      "Shaxsni kuzatish testlari"
+    ],
+    "correct": "Intellektual testlar"
+  },
+  {
+    "question": "Qisqa muddatli standart vazifalardan iborat bo’lib, bajarilishi natijasiga ko’ra shaxsning bilim, ko’nikma, malaka, individual xususiyatlarining rivojlanganlik darajasini o’rganish metodi………..deyiladi",
+    "options": [
+      "Test",
+      "Eksperiment",
+      "Anketa",
+      "Kuzatish"
+    ],
+    "correct": "Test"
+  },
+  {
+    "question": "Test tushunchasini psixologiya faniga qaysi olim olib kirgan?",
+    "options": [
+      "F.Galton",
+      "M. S. Bernshteyn",
+      "R. Kettel",
+      "L. S. Vigotskiy"
+    ],
+    "correct": "F.Galton"
+  },
+  {
+    "question": "«Ayzenk so’rovnoma» testi nimani o’rganadi?",
+    "options": [
+      "Shaxsning individual psixologik xususiyatlarini",
+      "Shaxsning bilish jarayonlarini",
+      "Diqqatni",
+      "Xotirani"
+    ],
+    "correct": "Shaxsning individual psixologik xususiyatlarini"
+  },
+  {
+    "question": "Inson akliy faoliyatini o'rganishning keng tarqalgan metodikalardan biri qaysi bandda to’g’ri ko’rsatilgan?",
+    "options": [
+      "Veksler testi",
+      "Koss kubiklar metodikasi",
+      "Meyli testi",
+      "Simon-Bine testi"
+    ],
+    "correct": "Veksler testi"
+  },
+  {
+    "question": "Hayot faoliyati xavfsizligi qanday usullarga ega deb hisoblanadi?",
+    "options": [
+      "Nazaiy metodologiya",
+      "Nazaiy",
+      "Metodologiya",
+      "Mehnat xavfsizligini chuqur o`rganish"
+    ],
+    "correct": "Nazaiy metodologiya"
+  },
+  {
+    "question": "Xavf-xatar nima?",
+    "options": [
+      "Odam sog`lig`iga bevosita zarar yetkazish",
+      "Xayot faoliyati xavfsizligi",
+      "Yong`inlar va falokatlar",
+      "Ishlab chiqarishning xavfli va zararli omillari"
+    ],
+    "correct": "Odam sog`lig`iga bevosita zarar yetkazish"
+  },
+  {
+    "question": "Xavfsizlik masalalarini hal qilishda foydalaniladigan choralar yig`indisi bu….?",
+    "options": [
+      "Xavfsizlikning sistemasi",
+      "Xavfsizlikni o`rganish tartibi",
+      "Moddiy obyekt",
+      "Element"
+    ],
+    "correct": "Xavfsizlikning sistemasi"
+  },
+  {
+    "question": "Ekologik xususiyatli favqulodda vaziyat?",
+    "options": [
+      "Atmosfera tarkibi va xususiyatining o`zgarishi",
+      "Zoonozin feksiyalar",
+      "Radiaktiv chiqindilarning saqlanish sig`imlaridan chiqib ketishi",
+      "Gidritexnik halokatlar va avariyalar"
+    ],
+    "correct": "Atmosfera tarkibi va xususiyatining o`zgarishi"
+  },
+  {
+    "question": "Epidemiologik vaziyatlar?",
+    "options": [
+      "Odamlarning ommaviy kasallanishlari nobud bo`lishlari",
+      "Hayvonlarning ommaviy kasallanishlari nobud bo`lishlari",
+      "O`simliklarning ommaviy kasalliklari nobud bo`lishi",
+      "Quruqlik tarkibining o`zgarishi bilan bog`liq bo`lgan xususiyat"
+    ],
+    "correct": "Odamlarning ommaviy kasallanishlari nobud bo`lishlari"
+  },
+  {
+    "question": "Fuqaro muhofazasining asosiy toifalaridan biri?",
+    "options": [
+      "Xalq xo`jaligi obyektlarini barqaror ishlashini ta`minlash",
+      "Fuqarolarni qurolli kuchlar safiga tayyorlash",
+      "Fuqarolarni jismoniy tayyorlash",
+      "Fuqarolarni ish bilan ta`minlash"
+    ],
+    "correct": "Xalq xo`jaligi obyektlarini barqaror ishlashini ta`minlash"
+  },
+  {
+    "question": "Favqulodda vaziyatlarni qaysi sinflarga bo`lish mumkin?",
+    "options": [
+      "Tasodifiy, shiddatli, sekin-asta tarqaluvchi",
+      "Yer ko`chkisi, suv toshqini",
+      "Avariyalar, halokatlar",
+      "Kimyoviy radiatsiyaviy"
+    ],
+    "correct": "Tasodifiy, shiddatli, sekin-asta tarqaluvchi"
+  },
+  {
+    "question": "Bir kishi o`rtacha bir kecha-kunduzda necha kg havo bilan nafas oladi?",
+    "options": [
+      "25 kg",
+      "10 kg",
+      "35 kg",
+      "15 kg"
+    ],
+    "correct": "25 kg"
+  },
+  {
+    "question": "Taksonomiya nima?",
+    "options": [
+      "Inson faoliyatiga qaratilgan narsalarni turkumlash",
+      "Ishlab chiqarishning xavfli va zararli omillari",
+      "Ishlab chiqarishning xavfli va zararli omillari",
+      "Hayot faoliyatiga to`g`ri kelmaydigan elementlar sistemasi"
+    ],
+    "correct": "Inson faoliyatiga qaratilgan narsalarni turkumlash"
+  },
+  {
+    "question": "Xavfsizlikni ta`minlash tamoyillariga kiradi?",
+    "options": [
+      "Yo`naltiruvchi, texnik, Tashkiliy boshqaruv",
+      "Zahiralash, erganomiklik, germatizasiyalash",
+      "Xavflarni yo`qotish, tartiblash, xavflarni vakuumlash",
+      "Xavf sababini aniqlash, vakuumlash"
+    ],
+    "correct": "Yo`naltiruvchi, texnik, Tashkiliy boshqaruv"
+  },
+  {
+    "question": "Geteroxroniya   haqidagi   ta’limotni qaysi olim ilgari surgan.",
+    "options": [
+      "P.K.Anoxin",
+      "I.A.Arshaviskiy",
+      "A.A.Markosyan",
+      "TYe.Kox"
+    ],
+    "correct": "P.K.Anoxin"
+  },
+  {
+    "question": "Embrional rivojlanishning nechanchi oyida aksonlarnin o’sishi boshlanadi.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": "3"
+  },
+  {
+    "question": "O’rta miyadagi qora substansiya qanday vazifani bajaradi.",
+    "options": [
+      "yutush va chaynash",
+      "muskullar tonusini",
+      "ko’rish",
+      "eshitish"
+    ],
+    "correct": "yutush va chaynash"
+  },
+  {
+    "question": "Skelet muskullarining energetik qoidasini qaysi olim yaratgan.",
+    "options": [
+      "I.A. Arshaviskiy",
+      "P.K.Anoxin",
+      "A.A.Markosyan",
+      "Ye.Kox"
+    ],
+    "correct": "I.A. Arshaviskiy"
+  },
+  {
+    "question": "Daminantalik tamoyili qaysi olim tomonidan shakillantirilgan.",
+    "options": [
+      "A.A. Uxtomiskiy",
+      "P.K.Anoxin",
+      "A.A.Markosyan",
+      "I.A. Arshaviskiy"
+    ],
+    "correct": "A.A. Uxtomiskiy"
+  },
+  {
+    "question": "O’rta  miyadagi  qizil  yadro  qanday vazifani bajaradi.",
+    "options": [
+      "muskullar tonusini",
+      "yutush va chaynash",
+      "ko’rish",
+      "eshitish"
+    ],
+    "correct": "muskullar tonusini"
+  },
+  {
+    "question": "Bosh va orqa miya massasining o’sishi  bolaning  necha  yoshligidan boshlan kattalarnikiga tenglashadi.",
+    "options": [
+      "8-10",
+      "12-14",
+      "14-16",
+      "16-18"
+    ],
+    "correct": "8-10"
+  },
+  {
+    "question": "Bir vaqtning o’zida berilgan uzoq muddatli qo’zg’alish o’chog’ining vaqtinchalik hukmronligi nima deb ataladi.",
+    "options": [
+      "Daminantlik",
+      "Qo’zg’aluvchanlik",
+      "Induksiya",
+      "Refleks"
+    ],
+    "correct": "Daminantlik"
+  },
+  {
+    "question": "Hozirda odamlar miyasining retikulyar farmatsiya qismida qanchadan  ortiq  yadrolar  va hujayralar guruxi aniqlangan.",
+    "options": [
+      "48",
+      "58",
+      "68",
+      "78"
+    ],
+    "correct": "48"
+  },
+  {
+    "question": "Akseleratsiya  terminini  fanga  qaysi olim kiritgan.",
+    "options": [
+      "Ye. Kox",
+      "P.K.Anoxin",
+      "A.A.Markosyan",
+      "I.A.Arshaviskiy"
+    ],
+    "correct": "Ye. Kox"
+  },
+  {
+    "question": "Homiladagi rivojlanishning nechanchi oyidan boshlab yarimsharlar to’lig’icha bosh miyani qoplab oladi.",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "7"
+    ],
+    "correct": "6"
+  },
+  {
+    "question": "Voyaga yetgan odamlarda katta yarimsharlarning vazni bosh miya vaznining qariyib necha % ni tashkil etadi.",
+    "options": [
+      "80",
+      "60",
+      "40",
+      "20"
+    ],
+    "correct": "80"
+  },
+  {
+    "question": "Yangi tug’ilgan bolalarda orqa miya necha sm ni tashkil qiladi.",
+    "options": [
+      "14-16",
+      "17-18",
+      "19-20",
+      "20-21"
+    ],
+    "correct": "14-16"
+  },
+  {
+    "question": "Uzunchoq  miyaning  uzunligi  necha mm ni tashkil qiladi.",
+    "options": [
+      "28 mm",
+      "30 mm",
+      "32 mm",
+      "34 mm"
+    ],
+    "correct": "28 mm"
+  },
+  {
+    "question": "Necha yoshli bolalarda miyachani o’lchami kattalarnikiga tenglashadi.",
+    "options": [
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "correct": "15"
+  },
+  {
+    "question": "Tibbiy gigienik metodi orqali nimalar o’rganiladi.",
+    "options": [
+      "Atrof muhit omillarini organizmga ta’siri o’rganiladi",
+      "Sog’lom va bemor bola organizmidagi o’zgarishlar o’rganiladi",
+      "Bolalar gigienasi o’rganiladi",
+      "Tibbiy gigienik tahlillar o’rganiladi"
+    ],
+    "correct": "Atrof muhit omillarini organizmga ta’siri o’rganiladi"
+  },
+  {
+    "question": "Endi tug’ulgan bolalarda qon umumiy tana vaznining necha % ni tashkil etadi.",
+    "options": [
+      "15",
+      "20",
+      "10",
+      "7"
+    ],
+    "correct": "15"
+  },
+  {
+    "question": "Timozin garmoni qaysi bezdan ajralib chiqadi.",
+    "options": [
+      "Timus",
+      "Qalqonsimon",
+      "Epifiz",
+      "Gipofiz"
+    ],
+    "correct": "Timus"
+  },
+  {
+    "question": "«Nutqni o‘stirish metodikasi» fanining maqsadi to‘g‘ri ko‘rsatilgan qatorni toping.",
+    "options": [
+      "Bitiruvchilarni maktabgacha yoshdagi bolalarda og‘zaki nutqni shakllantirishga doir faoliyatga tayyorlash hamda kasbiy ta’limni ikkinchi bosqich – magistraturada davom ettirish uchun zamin yaratishdan iborat",
+      "Turli yosh bosqichlarida bo‘lgan maktabgacha yoshdagi bolalar nutqini rivojlantirish xususiyatlarini ko‘ra olish va tushunish qobiliyatini shakllantirish",
+      "Metodik qo‘llanmalarni tanqidiy tahlil qilishga tayangan holda maktabgacha yoshdagi bolalar nutqiga ta’sir ko‘rsatish borasida o‘zining orginal usullari va yo‘llarini yaratishga intilishni rag‘batlantirish",
+      "Bolaning qadr-qimmatini va uning o‘ziga xosligini tushunish, bola nutqini «yaqin rivojlanishi hududi»ga qarab rivojlantirishni ko‘zda tutgan holda rivojlantirish xususiyatlarini hisobga olish"
+    ],
+    "correct": "Bitiruvchilarni maktabgacha yoshdagi bolalarda og‘zaki nutqni shakllantirishga doir faoliyatga tayyorlash hamda kasbiy ta’limni ikkinchi bosqich – magistraturada davom ettirish uchun zamin yaratishdan iborat"
+  },
+  {
+    "question": "Ikki tillilik va ko‘p tillilik muammosini hal etishda turli xil yondashuvlari to‘g‘ri ko‘rsatilgan qatorni toping",
+    "options": [
+      "Lingvistik, falsafiy, psixologik, pedagogik, sotsiologik va sotsiolingvistik",
+      "So‘zlash predmeti fikr bo‘lib, u «nimani nima bilandir birlashtirishga, nima bilan nimadir o‘rtasida munosabat o‘rnatishga intiladi",
+      "Nutq mexanizmi – bu jonli, doimo moslashib va takomillashib boradigan mexanizmdir",
+      "So‘zlardan ibora tuzish bo‘g‘inlari birligi sifatida belgilanadigan hamda nutqning asosiy operatsion mexanizmi harakatini amalga oshirishga yordam beradigan anglash, esda saqlab qolish jarayonlari ro‘y beradi"
+    ],
+    "correct": "Lingvistik, falsafiy, psixologik, pedagogik, sotsiologik va sotsiolingvistik"
+  },
+  {
+    "question": "Nutqni o‘stirish metodikasi” fanining vazifalari qaysi bandda to‘g‘ri ko‘rsatilgan",
+    "options": [
+      "Ilmiy-pedagogik asosda nutqni rivojlantirishning eng samarali vositalari, metodlari va usullarini ishlab chiqish, ular bilan tarbiyachilarini qurollantirishdan iboratdir",
+      "Bolalar tarbiyasiga oid umuminsoniy qadriyatlarni yoshlarga yetkazish",
+      "Yoshlarni oilaviy hayotga tayyorlash",
+      "Barcha javoblar to’g’ri"
+    ],
+    "correct": "Ilmiy-pedagogik asosda nutqni rivojlantirishning eng samarali vositalari, metodlari va usullarini ishlab chiqish, ular bilan tarbiyachilarini qurollantirishdan iboratdir"
+  },
+  {
+    "question": "Muloqot – bolada so‘zning paydo bo‘lishi, nutqning vujudga kelish muddatlari va sur’atini belgilovchi hal qiluvchi shartdir. Bu kimning pedagogik qarashi",
+    "options": [
+      "M.I.Lisina",
+      "Ye.A.Flerina",
+      "O.I.Solovyev",
+      "A.N.Govzdev"
+    ],
+    "correct": "M.I.Lisina"
+  },
+  {
+    "question": "Maktabgacha tarbiya muassasalarida jonli so‘z» asarining muallifi kim",
+    "options": [
+      "Ye.A.Flerina",
+      "Ye.I.Tixeyeva",
+      "O.I.Solovyev",
+      "A.N.Govzdev"
+    ],
+    "correct": "Ye.A.Flerina"
+  },
+  {
+    "question": "Ilk yosh: 1–3 yoshgacha bo‘lgan bolaning nutqining rivojlanishi to‘g‘ri berilgan qatorni toping",
+    "options": [
+      "Tovushga taqlid qilishga oid so‘zlardagi tovushlar bilan mustaqil o‘yinlarni va o‘yin harakatlarini turli xil tovushlar bilan kuzatib borishni qo‘llab-quvvatlash",
+      "Emotsional - erkin muloqot – yetakchi faoliyat turi hisoblanadi",
+      "Nutqning asosiy irsiy vazifasi – aloqa funksiyasi, ijtimoiy aloqalar va atrofdagilarga ta’siridan iborat",
+      "Bolalarning o‘z tashabbusiga ko‘ra yoki kattalarning taklifiga ko‘ra hikoya qilib berishga qiziqishini qo‘llab-quvvatlash, ertaklar, suratlar va o‘z shaxsiy tajribasiga oid taassurotlarning so‘zdagi mazmunini qisqa hikoya, mulohaza, tavsiflar yordamida ifodalashni o‘rganadi"
+    ],
+    "correct": "Tovushga taqlid qilishga oid so‘zlardagi tovushlar bilan mustaqil o‘yinlarni va o‘yin harakatlarini turli xil tovushlar bilan kuzatib borishni qo‘llab-quvvatlash"
+  },
+  {
+    "question": "Maktabgacha yoshdagi katta bolalarning dialogik nutqi negizida qanday nutq rivojlanadi",
+    "options": [
+      "Monologik",
+      "Emotsional-erkin muloqot",
+      "Lug‘at",
+      "Ravon nutq"
+    ],
+    "correct": "Monologik"
+  },
+  {
+    "question": "Qaysi davrda emotsional-erkin muloqot – yetakchi faoliyat turi hisoblanadi",
+    "options": [
+      "Go‘daklik yoshi: 0 – 1",
+      "Ilk yosh: 1–3",
+      "Maktabgacha davrdagi kichik yosh (3 – 5 yosh)",
+      "Maktabgacha davrdagi katta yosh (5–7 yosh)"
+    ],
+    "correct": "Go‘daklik yoshi: 0 – 1"
+  },
+  {
+    "question": "Ikki yoshga kelib bolaning lug‘at zaxirasi nechta so‘zga yetadi.",
+    "options": [
+      "200–300 ta so‘z",
+      "100–200 ta so‘z",
+      "100–150 ta so‘z",
+      "300–400 ta so‘z"
+    ],
+    "correct": "200–300 ta so‘z"
+  },
+  {
+    "question": "Maktabgacha ta’lim muassasalarida mashg‘ulotlar bolalarga o‘zga tilni o‘qitishning asosiy shakli hisoblanadi. Katta guruhlarda mashg‘ulot necha daqiqa davomida o‘tkazish tavsiya qilinadi",
+    "options": [
+      "20–25 daqiqa",
+      "15–20 daqiqa",
+      "25–30 daqiqa",
+      "30–35 daqiqa"
+    ],
+    "correct": "20–25 daqiqa"
+  },
+  {
+    "question": "Hafta davomida 3 yoshli bola nechta so‘zlarni o‘zlashtirishlari mumkin",
+    "options": [
+      "5 ta so‘z",
+      "10 ta so‘z",
+      "3 ta so‘z",
+      "1 ta so‘z"
+    ],
+    "correct": "5 ta so‘z"
+  },
+  {
+    "question": "1 yoshdan 3 yoshgacha bo‘lgan bolalar nutqini rivojlantirishga doir mashg‘ulotlar turlari to‘g‘ri berilgan qatorni toping",
+    "options": [
+      "Didaktik o‘yinlar, ermak o‘yinlar, sahna ko‘rinishlari shakli",
+      "Bunda ko‘rgazmaviylik, o‘yin usullari va didaktik o‘yinlarni",
+      "Bilimlarni umumlashtirish va tizimlashtirishga oid mashg‘ulotlar",
+      "Bilimlar, mahorat va ko‘nikmalar mustahkamlashga oid mashg‘ulotlar"
+    ],
+    "correct": "Didaktik o‘yinlar, ermak o‘yinlar, sahna ko‘rinishlari shakli"
+  },
+  {
+    "question": "Maktabgacha yoshdagi katta bolalarni nutqiy rivojlantirishga doir vazifalar to‘g‘ri berilgan qatorni toping",
+    "options": [
+      "Til voqeligini eng oddiy anglashni rivojlantirish, bolalarni «tovush», «so‘z», «gap» atamalari bilan tanishtirish",
+      "Nutqning asosiy irsiy vazifasi – aloqa funksiyasi, ijtimoiy aloqalar va atrofdagilarga ta’siridan iborat",
+      "Tovushga taqlid qilishga oid so‘zlardagi tovushlar bilan mustaqil o‘yinlarni va o‘yin harakatlarini turli xil tovushlar bilan kuzatib borishni qo‘llab-quvvatlash",
+      "Emotsional-erkin muloqot – yetakchi faoliyat turi hisoblanadi"
+    ],
+    "correct": "Til voqeligini eng oddiy anglashni rivojlantirish, bolalarni «tovush», «so‘z», «gap» atamalari bilan tanishtirish"
+  },
+  {
+    "question": "Bolalarda artikulatsiya apparatining harakatchanligini rivojlantirish, bo‘g‘inlardagi, so‘zlardagi tovushlarni o‘zga tilining orfoyepik qoidalariga mos ravishda sof, tushunarli ifodalashni shakllantirish nimaga ta’rif berilgan",
+    "options": [
+      "To‘g‘ri talaffuz",
+      "Lug‘at",
+      "Grammatika",
+      "Ravon nutq"
+    ],
+    "correct": "To‘g‘ri talaffuz"
+  },
+  {
+    "question": "Tayyorlash guruhi bolalari nechta iboradan tarkib topgan ravon hikoya tuza oladi",
+    "options": [
+      "8–12 ta ibora",
+      "10–12 ta ibora",
+      "8–10 ta ibora",
+      "5–7 ta ibora"
+    ],
+    "correct": "8–12 ta ibora"
+  },
+  {
+    "question": "Didaktik maqsadlar bo‘yicha mashg‘ulotlar turlarini ajratib ko‘rsatilgan qatorni toping",
+    "options": [
+      "barcha javoblar to‘g‘ri",
+      "Bilimlarni umumlashtirish va tizimlashtirishga oid mashg‘ulotlar",
+      "Bilimlar, mahorat va ko‘nikmalar mustahkamlashga oid mashg‘ulotlar",
+      "Yangi materialni ma’lum qilish mashg‘uloti"
+    ],
+    "correct": "barcha javoblar to‘g‘ri"
+  },
+  {
+    "question": "1 yoshdan 3 yoshgacha bo‘lgan bolalar nutqini rivojlantirishga doir mashg‘ulot turlari to‘g‘ri berilgan qatorni toping",
+    "options": [
+      "Didaktik o‘yinlar, ermak o‘yinlar, sahna ko‘rinishlari shakl",
+      "Bunda ko‘rgazmaviylik, o‘yin usullari va didaktik o‘yinlarni",
+      "Bilimlarni umumlashtirish va tizimlashtirishga oid mashg‘ulotlar",
+      "Bilimlar, mahorat va ko‘nikmalar mustahkamlashga oid mashg‘ulotlar"
+    ],
+    "correct": "Didaktik o‘yinlar, ermak o‘yinlar, sahna ko‘rinishlari shakl"
+  },
+  {
+    "question": "Nutqni ilk rivojlantirish ikki davrga bo‘linadi bular qaysilar",
+    "options": [
+      "Birinchisi – tayyorgarlik, ikkinchisi – tashkiliy",
+      "Birinchisi – tayyorgarlik, ikkinchisi – mustaqil nutqni rasmiylashtirish",
+      "Birinchisi – tashkiliy, ikkinchisi – mustaqil nutqni rasmiylashtirish",
+      "Birinchisi – tayyorgarlik, ikkinchisi – mustaqil"
+    ],
+    "correct": "Birinchisi – tayyorgarlik, ikkinchisi – tashkiliy"
+  },
+  {
+    "question": "Ta’lim metodlari to‘g‘ri berilgan qatorni toping",
+    "options": [
+      "Ko‘rgazmalilik, og‘zaki bayon qilish, amaliy metod",
+      "Didaktik o‘yinlar, ermak o‘yinlar, sahna ko‘rinishlari shakli",
+      "Ko‘rgazmalilik, didaktik, amaliy metod",
+      "Ko‘rgazmalilik, sahna ko‘rinishlari shakli"
+    ],
+    "correct": "Ko‘rgazmalilik, og‘zaki bayon qilish, amaliy metod"
+  },
+  {
+    "question": "Nutqiy namuna – bu",
+    "options": [
+      "Bu tarbiyachining to‘g‘ri, ilgaridan mashq qilingan nutqiy faoliyatidir",
+      "Bolalarga qanday harakat qilish, qanday qilib natijaga erishish mumkinligi tushuntiriladi",
+      "Bilimlarni biridan ikkinchisiga berish maqsadida o‘qituvchi va o‘quvchi tomonidan amalga oshirilayotgan harakatga aytiladi",
+      "O‘rgatuvchi usul bo‘lib, unda bolaning javobi yoki hikoyasi haqida asoslangan mulohaza bildiriladi"
+    ],
+    "correct": "Bu tarbiyachining to‘g‘ri, ilgaridan mashq qilingan nutqiy faoliyatidir"
+  },
+  {
+    "question": "Qayta hikoya qilishga ta’rif qaysi qatorda to‘g‘ri berilgan",
+    "options": [
+      "Eshitilgan badiiy asarni ravon, ifodali aytib berish",
+      "Lug‘atni rivojlantirishda uning sifat jihatidan takomillashtirilishi oldingi o‘ringa chiqadi",
+      "Maktabgacha davrdagi katta yoshda nutqning grammatik jihatdan to‘g‘riligini shakllantirish nutqqa nisbatan tanqidiy munosabatning paydo bo‘lganligi",
+      "Nutqning tovush madaniyatini tarbiyalash ham til voqeligini eng oddiy tarzda anglashni shakllantirish bilan o‘zaro bog‘liqdir"
+    ],
+    "correct": "Eshitilgan badiiy asarni ravon, ifodali aytib berish"
+  },
+  {
+    "question": "Hafta davomida 4 yoshli bola nechta miqdordagi so‘zlarni o‘zlashtirishlari mumkin",
+    "options": [
+      "10 ta so‘z",
+      "20 ta so‘z",
+      "15 ta so‘z",
+      "30 ta so‘z"
+    ],
+    "correct": "10 ta so‘z"
+  },
+  {
+    "question": "Maktabgacha yoshdagi bolalar uchun hikoyalarning necha turga bo‘linadi",
+    "options": [
+      "Uch",
+      "besh",
+      "To‘rt",
+      "Olti"
+    ],
+    "correct": "Uch"
+  },
+  {
+    "question": "Ilk turdagi nutqiy rivojlanishda maxsus tayyorgarliksiz hikoya qilib berish necha yoshdan boshlanadi",
+    "options": [
+      "4–5 yoshdan",
+      "2–3 yoshdan",
+      "3–4 yoshdan",
+      "5–6 yoshdan"
+    ],
+    "correct": "4–5 yoshdan"
+  },
+  {
+    "question": "Lug‘atni boyitish metodlari to‘g‘ri berilgan qatorni toping",
+    "options": [
+      "Atrof-olamni bevosita kuzatish, mazmuni bolalarga notanish bo‘lgan yoki juda kam tanish bo‘lgan suratlarni ko‘rsatish; badiiy asarlarni o‘qish",
+      "Ko‘rgazmalilik, didaktik , badiiy asarlarni o‘qish",
+      "Didaktik o‘yinlar, ermak o‘yinlar, sahna ko‘rinishlari shakli",
+      "Ko‘rgazmalilik, og‘zaki bayon qilish, amaliy metod"
+    ],
+    "correct": "Atrof-olamni bevosita kuzatish, mazmuni bolalarga notanish bo‘lgan yoki juda kam tanish bo‘lgan suratlarni ko‘rsatish; badiiy asarlarni o‘qish"
+  },
+  {
+    "question": "Bola o‘ziga tanish ertak qahramonlaridan biri rolini o‘ynaydi, o‘yin jarayonida u qahramon so‘zlarini takrorlaydi va shu tariqa o‘z nutqini boyitadi. Bu qanday o‘yin turiga kiradi",
+    "options": [
+      "Syujetli o‘yin",
+      "Sahnalashtirish o‘yin",
+      "«Rejissyorlik» o‘yin",
+      "Rolli o‘yin"
+    ],
+    "correct": "Syujetli o‘yin"
+  },
+  {
+    "question": "Hafta davomida 3 yoshli bola nechta miqdordagi so‘zlarni o‘zlashtirishlari mumkin",
+    "options": [
+      "6 ta so‘z.",
+      "5 ta so‘z.",
+      "7 ta so‘z",
+      "10 ta so‘z"
+    ],
+    "correct": "6 ta so‘z."
+  },
+  {
+    "question": "Bola o‘ziga tanish ertak qahramonlaridan biri rolini o‘ynaydi, o‘yin jarayonida u qahramon so‘zlarini takrorlaydi va shu tariqa o‘z nutqini boyitadi. Bu qanday o‘yin turiga kiradi",
+    "options": [
+      "Sahnalashtirish o‘yin",
+      "«Rejissyorlik» o‘yin",
+      "Rolli o‘yin",
+      "Syujetli o‘yin"
+    ],
+    "correct": "Sahnalashtirish o‘yin"
+  },
+  {
+    "question": "Hafta davomida 7 yoshli bola nechta turdagi so‘zlarni o‘zlashtirishlari mumkin",
+    "options": [
+      "10 ta so‘z",
+      "15 ta so‘z",
+      "20 ta so‘z",
+      "30 ta so‘z"
+    ],
+    "correct": "10 ta so‘z"
+  },
+  {
+    "question": "Motivni qondirish uchun nima qilmoq lozim.Nutqiy faoliyatda bolalarning real qiziqishlari va ehtiyojlariga asoslangan ma’noning mavjudligidir. Nimaga ta’rif berilgan",
+    "options": [
+      "Estetik motivatsiya",
+      "Individuallikni hisobga olish",
+      "Muvaffaqiyat motivatsiyasi",
+      "Bola maqsadni anglab yetishi"
+    ],
+    "correct": "Estetik motivatsiya"
+  },
+  {
+    "question": "O‘yinchoqlar, rasmlarni ko‘zdan kechirish, didaktik o‘yinlar, so‘zli mashqlar va boshq. Qanday metod turiga kiradi",
+    "options": [
+      "Lug‘atni mustahkamlash va faollashtirish metodlari",
+      "Badiiy asarlarni o‘qish",
+      "Atrof-olamni bevosita kuzatish",
+      "Diafilmlar va kinofilmlar"
+    ],
+    "correct": "Lug‘atni mustahkamlash va faollashtirish metodlari"
+  },
+  {
+    "question": "Maktabgacha yoshdagi bolalar sekin so‘zlashdan ko‘ra ko‘proq tez sur’atda so‘zlaydilar. Bu nutqning tushunarliligi, aniqligiga salbiy ta’sir ko‘rsatadi, tovush artikulatsiyasi yomonlashadi, ba’zan alohida tovushlar, bo‘g‘inlar va hatto so‘zlar tushib qoladi. Nimaga ta’rif berilgan",
+    "options": [
+      "Artikulatsiya apparatini rivojlantirish",
+      "Nutq sur’atiga doir ishlar",
+      "Orfoepiyaga doir ishlar",
+      "Diksiyaga oid ishlar"
+    ],
+    "correct": "Artikulatsiya apparatini rivojlantirish"
+  },
+  {
+    "question": "Tayyorlash guruhi bolalari nechta iboradan tarkib topgan ravon hikoya tuza oladi",
+    "options": [
+      "8–10 ta ibora",
+      "5–7 ta ibora",
+      "10–12 ta ibora",
+      "8–12 ta ibora"
+    ],
+    "correct": "8–10 ta ibora"
+  },
+  {
+    "question": "Bolalar nutqini rivojlantirishning yosh xususiyatlarini hisobga olgan holda nutqning tovush madaniyatini shakllantirishni nechta asosiy bosqichga ajratish mumkin",
+    "options": [
+      "Uch",
+      "Besh",
+      "To‘rt",
+      "Olti"
+    ],
+    "correct": "Uch"
+  },
+  {
+    "question": "Hafta davomida 7 yoshli bola nechta miqdordagi so‘zlarni o‘zlashtirishlari mumkin",
+    "options": [
+      "30 ta so‘z",
+      "20 ta so‘z",
+      "15 ta so‘z",
+      "10 ta so‘z"
+    ],
+    "correct": "30 ta so‘z"
+  },
+  {
+    "question": "Faqat jarangli undoshlar berilgan qatorni toping.",
+    "options": [
+      "b, v, d, z, g, g‘, y.",
+      "t, g, x, ts, y, z.",
+      "b, f, z, sh, g, x.",
+      "b, v, k, g, x, y, t."
+    ],
+    "correct": "b, v, d, z, g, g‘, y."
+  },
+  {
+    "question": "Berilgan so‘zlarning qaysilarida tovush va harflar miqdori teng emas?",
+    "options": [
+      "jang, chang.",
+      "elak, ofat.",
+      "baxt, taxt.",
+      "soat, sinf."
+    ],
+    "correct": "jang, chang."
+  },
+  {
+    "question": "Chuqur til orqa undosh tovushlari berilgan qatorni aniqlang.",
+    "options": [
+      "gʻ, q. x.",
+      "j, r, p.",
+      "s, z, sh.",
+      "m, t, ng."
+    ],
+    "correct": "gʻ, q. x."
+  },
+  {
+    "question": "Sonor tovushlar berilgan qatorni toping.",
+    "options": [
+      "r, m, n.",
+      "v, f, ng.",
+      "k, q, m.",
+      "q, x, n."
+    ],
+    "correct": "r, m, n."
+  },
+  {
+    "question": "Fonetik talaffuziga ko‘ra yozilishi qoidalashtirilgan so‘zlar berilgan javobni aniqlang.",
+    "options": [
+      "xuquqi, singli.",
+      "olgan, ishtiroki.",
+      "o‘zagi, qishloq.",
+      "bargga, sog‘ga."
+    ],
+    "correct": "xuquqi, singli."
+  },
+  {
+    "question": "Qaysi qatordagi so‘zlar bo‘g‘in ko‘chirish qoidalariga xilof tarzda yozilgan?",
+    "options": [
+      "ko‘n-gil, deng-iz.",
+      "aba-diy, ko‘r-gan.",
+      "mat-baa, ki-tob.",
+      "ma-lo-mat, pe-shona"
+    ],
+    "correct": "ko‘n-gil, deng-iz."
+  },
+  {
+    "question": "Noto‘g‘ri yozilgan so‘zlar qatorini aniqlang.",
+    "options": [
+      "taasurot, tug‘uldi.",
+      "muvaffaqiyat, quruq.",
+      "mulozamat, muomala.",
+      "maqsad, shariat."
+    ],
+    "correct": "taasurot, tug‘uldi."
+  },
+  {
+    "question": "H tovushi X bilan almashtirilganda o‘z ma’nosini o‘zgartiruvchi so‘zlar qatorini toping.",
+    "options": [
+      "ruh, hol, hush.",
+      "bahor, dastgoh, hayo.",
+      "siyoh, hasad, hazm.",
+      "xal, shoh, had"
+    ],
+    "correct": "ruh, hol, hush."
+  },
+  {
+    "question": "Qaysi qatordagi so‘zlar yasalganda o‘zakda o‘zgarish yuz bergan?",
+    "options": [
+      "o‘quvchi, to‘quvchi, sanamoq.",
+      "gulzor, o‘tloq, yashamoq",
+      "ishchi, sanamoq, ilmli.",
+      "o‘quvchi, kuldon, oshamoq."
+    ],
+    "correct": "o‘quvchi, to‘quvchi, sanamoq."
+  },
+  {
+    "question": "Qaysi qatorda faqat jarangli undoshlarni ifodalaydigan harflar joylashgan?",
+    "options": [
+      "v, b, g, d, j, z.",
+      "j, p, t, sh, x, r.",
+      "f, m, s, sh, q, k.",
+      "k, q, x, h, b, d."
+    ],
+    "correct": "v, b, g, d, j, z."
+  },
+  {
+    "question": "Metateza hodisasiga uchragan so‘zlar qatorini toping.",
+    "options": [
+      "dayro, yog‘mir, avhol.",
+      "istol, istul, yig‘na.",
+      "essin, tussin, tuzsiz.",
+      "zaral, bironta, muyastar."
+    ],
+    "correct": "dayro, yog‘mir, avhol."
+  },
+  {
+    "question": "Singarmonizm hodisasi deb nimaga aytiladi?",
+    "options": [
+      "unlilar uyg‘unligi, qo‘shimchadagi unlilarning so‘z o‘zagidagi unlilarga moslashuvi.",
+      "so‘zdagi yonma-yon kelgan tovushlardan birining kuchsiz aytilishi.",
+      "so‘zdagi unli tovushlarning son jihatidan ko‘payishi.",
+      "so‘z tarkibidagi bir unlining ikki unli tarzida talaffuz etilishi."
+    ],
+    "correct": "unlilar uyg‘unligi, qo‘shimchadagi unlilarning so‘z o‘zagidagi unlilarga moslashuvi."
+  },
+  {
+    "question": "Xato yozilgan so‘zlar qatorini toping?",
+    "options": [
+      "uvillamoq, qovurlar, ulgirmoq.",
+      "tuyg‘u, tushunmoq, surunkali.",
+      "buzilib, quzg‘unlar, guldiros.",
+      "direza, samovar, tamosho."
+    ],
+    "correct": "uvillamoq, qovurlar, ulgirmoq."
+  },
+  {
+    "question": "Qaysi qator so‘zlaridagi qo‘sh undoshlarning bir tovush tarzida talaffuz etish ma’no o‘zgarishiga olib keladi?",
+    "options": [
+      "sodda, qattiq, silla.",
+      "makkor, oppoq, qattiq.",
+      "modda, tannoz, kinna.",
+      "chilla, salla, qirra."
+    ],
+    "correct": "sodda, qattiq, silla."
+  },
+  {
+    "question": "So‘z o‘rtasida yonma-yon kelgan ikkita bir xil undoshdan biri talaffuzda eshitilmaydigan, ammo yozuvda saqlanadigan so‘zlar qatorini toping?",
+    "options": [
+      "million, komissar, artilleriya.",
+      "millat, salla, metall.",
+      "tonna, agressor, attor.",
+      "arra, duppi, tilla."
+    ],
+    "correct": "million, komissar, artilleriya."
+  },
+  {
+    "question": "“N” tovushdan keyin “b”, “p” yoki “m” lab tovushlari kelganda, “n” undoshi qanday talaffuz qilinadi va qanday yoziladi?",
+    "options": [
+      "“n” tovushi “m” ga moyil talaffuz etiladi, ammo “n” yoziladi.",
+      "“n” tovushi “n” tarzida talaffuz etiladi va “n” yoziladi.",
+      "“n” tovushi talaffuz etilmaydi, yozuvda saqlanadi.",
+      "“n” tovush “m” ga moyil talaffuz etiladi va “m” yoziladi."
+    ],
+    "correct": "“n” tovushi “m” ga moyil talaffuz etiladi, ammo “n” yoziladi."
+  },
+  {
+    "question": "Leksikologiya nimani tekshiradi?",
+    "options": [
+      "leksik birliklarni, so‘z boyligini tekshiradi.",
+      "so‘zlarning tovush tomonini tekshiradi.",
+      "so‘zlarning barqaror bog‘lanmasini tekshiradi.",
+      "so‘zlarning erkin bog‘lanmasini tekshiradi."
+    ],
+    "correct": "leksik birliklarni, so‘z boyligini tekshiradi."
+  },
+  {
+    "question": "Leksema…",
+    "options": [
+      "tilning lug‘aviy ma’no ifodalaydigan eng kichik, mustaqil birligi.",
+      "tilning grammatik ma’no ifodalaydigan eng kichik, mustaqil birligi.",
+      "tilning lug‘aviy ma’no ifodalamaydigan eng kichik, mustaqil birligi.",
+      "tilning ba’zan lug‘aviy ma’no ifodalaydigan eng kichik, mustaqil birligi."
+    ],
+    "correct": "tilning lug‘aviy ma’no ifodalaydigan eng kichik, mustaqil birligi."
+  },
+  {
+    "question": "Partonimik munosabatlar…",
+    "options": [
+      "so‘zlarning butun-bo‘lak munosabati ifodalanadigan turi.",
+      "butun-bo‘lakni ifodalaydigan turi.",
+      "butun yoki bo‘laklarning ma’lum to‘dasi.",
+      "faqat butunlardan tashkil topgan turi."
+    ],
+    "correct": "so‘zlarning butun-bo‘lak munosabati ifodalanadigan turi."
+  },
+  {
+    "question": "Giponimik munosabatlar…",
+    "options": [
+      "so‘zlarning tur-jins munosabati ifodalanadigan turi.",
+      "so‘zlarning butun-bo‘lak munosabati ifodalanadigan turi.",
+      "butun yoki bo‘laklarning ma’lum to‘dasi.",
+      "faqat butunlardan tashkil topgan turi."
+    ],
+    "correct": "so‘zlarning tur-jins munosabati ifodalanadigan turi."
+  },
+  {
+    "question": "Gradual munosabatlar…",
+    "options": [
+      "so‘zlarning darajalanish munosabatini ifodalaydigan turi.",
+      "so‘zlarning butun-bo‘lak munosabati ifodalanadigan turi.",
+      "so‘zlarning tur-jins munosabati ifodalanadigan turi.",
+      "faqat butunlardan tashkil topgan turi."
+    ],
+    "correct": "so‘zlarning darajalanish munosabatini ifodalaydigan turi."
+  },
+  {
+    "question": "Iyerarxik munosabatlar…",
+    "options": [
+      "so‘zlarning pog‘onaviylik munosabatini ifodalaydigan turi.",
+      "so‘zlarning butun-bo‘lak munosabati ifodalanadigan turi.",
+      "so‘zlarning tur-jins munosabati ifodalanadigan turi.",
+      "so‘zlarning darajalanish munosabatini ifodalaydigan turi."
+    ],
+    "correct": "so‘zlarning pog‘onaviylik munosabatini ifodalaydigan turi."
+  },
+  {
+    "question": "Semantika nimani o‘rganadi?",
+    "options": [
+      "so‘zlarning ma’nosini.",
+      "tilning lug‘at tarkibini.",
+      "so‘zlarning kelib chiqishini.",
+      "tilning hozirgi mavjud so‘z boyligini."
+    ],
+    "correct": "so‘zlarning ma’nosini."
+  },
+  {
+    "question": "Ko‘p ma’noli so‘zlar qaysi javobda to‘liq ko‘rsatilgan?",
+    "options": [
+      "oyoq, o‘t, yuz, ko‘k.",
+      "buloq, uyg‘on, kuy, olam.",
+      "yer, bir, koptok, ko‘k.",
+      "tish, surat, taom, shox."
+    ],
+    "correct": "oyoq, o‘t, yuz, ko‘k."
+  },
+  {
+    "question": "Qaysi gapda “ochiq” so‘zi o‘z ma’nosida qo‘llangan?",
+    "options": [
+      "ularning eshigi ertalabdan ochiq.",
+      "u ochiq, samimiy yigit.",
+      "qizining peshonasi ochiq edi.",
+      "Abror qo‘li ochiqligidan cholning iltimosini qaytarmadi."
+    ],
+    "correct": "ularning eshigi ertalabdan ochiq."
+  },
+  {
+    "question": "“Shirin” so‘zi qaysi gapda ko‘chma ma’noda kelgan?",
+    "options": [
+      "xayolini birpasda shirin xotiralar chulg‘adi.",
+      "shirin-shirin uzumlar patnisga qo‘yildi.",
+      "sumalak – shirin taom.",
+      "mineral tuzlar shirin suvda ko‘p."
+    ],
+    "correct": "xayolini birpasda shirin xotiralar chulg‘adi."
+  },
+  {
+    "question": "Omonim so‘zlar qaysi javobda to‘g‘ri berilgan?",
+    "options": [
+      "kul, yer, et.",
+      "burun, uch, yoqa, tuyoq.",
+      "bosh, etak, quloq, oqsoqol.",
+      "oq, yoki, ter, tuz."
+    ],
+    "correct": "kul, yer, et."
+  },
+  {
+    "question": "Bir xil so‘z turkumiga xos omonimlar qaysi javobda keltirilgan?",
+    "options": [
+      "mol, chang, qovoq.",
+      "toy, tok, oq, yoq.",
+      "tush, yosh, ko‘r, yoz.",
+      "yosh, kul, un, tut."
+    ],
+    "correct": "mol, chang, qovoq."
+  },
+  {
+    "question": "Qaysi javobda paronimiga ega so‘zlar berilgan?",
+    "options": [
+      "asr, asl, azm, amr.",
+      "afzal, fakt, irq, naql.",
+      "qolmoq, bosh, otmoq, tuzla.",
+      "bahs, jips, diplomat."
+    ],
+    "correct": "asr, asl, azm, amr."
+  },
+  {
+    "question": "“Asl” so‘zi qaysi gapda noto‘g‘ri qo‘llanilgan?",
+    "options": [
+      "ko‘ylak asl shohidan tikilgan.",
+      "qizchaning asl ismi – Mehrinoz.",
+      "so‘zning asl ma’nosi nima?",
+      "asl haqiqatdan xabardormisiz?"
+    ],
+    "correct": "ko‘ylak asl shohidan tikilgan."
+  },
+  {
+    "question": "Qaysi javobda sinonim so‘zlar berilgan?",
+    "options": [
+      "yuksalmoq, o‘smoq, rivojlanmoq, taraqqiy etmoq.",
+      "uchramoq, yo‘liqmoq, duch kelmoq, urilmoq.",
+      "yakka, tanho, yolg‘iz, betaraf.",
+      "yuz, aft, rang, soz."
+    ],
+    "correct": "yuksalmoq, o‘smoq, rivojlanmoq, taraqqiy etmoq."
+  },
+  {
+    "question": "Fe’l sinonimlar qatorini toping.",
+    "options": [
+      "o‘smoq, taraqqiy qilmoq, voyaga etmoq.",
+      "yel, shamol, shabada.",
+      "chidam, sabr, toqat.",
+      "do‘st, birodar, qadrdon."
+    ],
+    "correct": "o‘smoq, taraqqiy qilmoq, voyaga etmoq."
+  },
+  {
+    "question": "Payt-zamonni bildiruvchi antonimlar qatorini toping.",
+    "options": [
+      "qish-yoz, kun-tun, bugun-erta, hozir-qadim.",
+      "ichi-sirti, nari-beri, yer-osmon, yaqin-uzoq.",
+      "tez-sokin, ildam-bo‘sh, baland-past.",
+      "tanish-notanish, aqlli-aqlsiz, dono-ahmoq."
+    ],
+    "correct": "qish-yoz, kun-tun, bugun-erta, hozir-qadim."
+  },
+  {
+    "question": "Qaysi sinonimik qatorda asosiy so‘z birinchi berilgan?",
+    "options": [
+      "ko‘p – ancha – mo‘l.",
+      "saodat – baxt – tole.",
+      "ozgina – oz – jinday.",
+      "moviy – zangori – ko‘k."
+    ],
+    "correct": "ko‘p – ancha – mo‘l."
+  },
+  {
+    "question": "“Aljimoq” so‘zining oddiy nutqqa xos bo‘lgan sinonimlarini toping?",
+    "options": [
+      "ezmalanmoq, ko‘p gapirmoq.",
+      "aljimoq, vaysamoq.",
+      "so‘zlamoq, gapirmoq, chug‘irlamoq",
+      "bildiramoq"
+    ],
+    "correct": "ezmalanmoq, ko‘p gapirmoq."
+  },
+  {
+    "question": "Qaysi gapda ikkita eskirgan so‘z qo‘llangan?",
+    "options": [
+      "Navoiy devonxonaga mirzalarni yig‘di.",
+      "tabib olomon orasiga yashirindi.",
+      "bu shaharda chilangarlar ko‘p.",
+      "ellikboshi dahlizdan kirdi."
+    ],
+    "correct": "Navoiy devonxonaga mirzalarni yig‘di."
+  },
+  {
+    "question": "Qaysi javobda faqat shevaga xos so‘zlar berilgan?",
+    "options": [
+      "momo, gechi, kelavuz.",
+      "daydi, echki, kelayotir.",
+      "tovoq, shoti, kelamiz.",
+      "chelak, tog‘a, kelopmiz."
+    ],
+    "correct": "momo, gechi, kelavuz."
+  },
+  {
+    "question": "Tikuvchilik kasbiga xos so‘zlar qaysi javobda keltirilgan?",
+    "options": [
+      "yigiruv, andaza, astar.",
+      "satin, bog‘bon, choyshab.",
+      "toʻqima, uskuna, kamomad.",
+      "gazlama, qotishma, savdo."
+    ],
+    "correct": "yigiruv, andaza, astar."
+  },
+  {
+    "question": "Ot yasovchi affikslar qatorini toping.",
+    "options": [
+      "-chi, -dosh, -kor.",
+      "-chi, -la, -lan.",
+      "-kor, -chi, -iy.",
+      "-ki, -ag‘on, -mand."
+    ],
+    "correct": "-chi, -dosh, -kor."
+  },
+  {
+    "question": "-dor affiksi qanday otlarni hosil qiladi?",
+    "options": [
+      "asosdan anglashilgan narsa-predmetga ega bo‘lgan shaxs ma’nosidagi ot yasaydi.",
+      "asosdan anglashilgan ish-harakat bilan ko‘p shug‘ullanuvchi, shunga                                                                                                                                                           berilgan shaxsni anglatuvchi ot yasaydi.",
+      "asosdan anglashilgan narsa-predmetga qarovchi, uni saqlovchi shaxs oti yasaydi.",
+      "asosdan anglashilgan narsaga bir xil aloqador, ishtirokchi bo‘lgan shaxs ma’nosidagi ot yasaydi."
+    ],
+    "correct": "asosdan anglashilgan narsa-predmetga ega bo‘lgan shaxs ma’nosidagi ot yasaydi."
+  },
+  {
+    "question": "Qaysi qatorda faqat tub so‘zlar berilgan?",
+    "options": [
+      "tirik, bo‘lak, yurak.",
+      "quloqchin, bo‘lak, yirtqich.",
+      "bilim, tilak, ishonch.",
+      "tilmoch, soat, sabrli."
+    ],
+    "correct": "tirik, bo‘lak, yurak."
+  },
+  {
+    "question": "Kompozitsiya usuli bilan yasalgan sifatlar qatorini toping?",
+    "options": [
+      "toshbag‘ir, otashqalb.",
+      "toshko‘mir, tuyaqush, karnaygul.",
+      "oybolta, ko‘kqarg‘a, mingoyoq.",
+      "qo‘ziqorin, qizilishton, toshko‘mir."
+    ],
+    "correct": "toshbag‘ir, otashqalb."
+  },
+  {
+    "question": "Asos anglatgan tushunchaga egalik ma’nosini ifodalovchi sifat yasovchi yasovchi qo‘shimchani toping?",
+    "options": [
+      "-iy, -viy.",
+      "-mas, -ildoq.",
+      "-kin, -ma.",
+      "-chi, -simon."
+    ],
+    "correct": "-iy, -viy."
+  },
+  {
+    "question": "Shuni hamisha yodingizda saqlanigki, birovga yolg‘on gapirmoq eng katta gunohdir. Ushbu qo‘shma gapning turini toping.",
+    "options": [
+      "to‘ldiruvchi ergash gapli qo‘shma gap.",
+      "ega ergash gapli qo‘shma gap.",
+      "hol ergash gapli qo‘shma gap.",
+      "aniqlovchi ergash gapli qo‘shma gap."
+    ],
+    "correct": "to‘ldiruvchi ergash gapli qo‘shma gap."
+  },
+  {
+    "question": "Qaysi qatorda aniqlovchi ergash gapli qo‘shma gap berilgan?",
+    "options": [
+      "sevgi shunday navbohorki, u tikandan gul qilur.",
+      "shuni ayaglamoq kerakki, ota-ona uchun farzanddan"
+    ],
+    "correct": "sevgi shunday navbohorki, u tikandan gul qilur."
+  },
+  {
+    "question": "ko‘ra yaqinroq kimsa yo‘q.",
+    "options": [
+      "dutor chalib o‘tirsam, tori uzilib ketdi.",
+      "soni ko‘p, lekin salmog‘i yo‘q."
+    ],
+    "correct": null
+  },
+  {
+    "question": "To‘siqsiz tobe gapli qo‘shma gap berilgan qatorni aniqlang.",
+    "options": [
+      "hali qish tugamagan bo‘lsa ham bahor nafasi sezilardi.",
+      "yulduzlar bitta-bitta so‘nib ufq oqara boshladi.",
+      "qaerda belgi bo‘lsa, o‘sha yerda odam yo‘ldan adashmaydi.",
+      "biz yaxshi tayyorlandik, birinchi g‘alaba qo‘lga kirdi."
+    ],
+    "correct": "hali qish tugamagan bo‘lsa ham bahor nafasi sezilardi."
+  },
+  {
+    "question": "Quyidagi qo‘shma gapning turini toping:Ayt, kirsin.",
+    "options": [
+      "bog‘lovchisiz qo‘shma gap.",
+      "shart ergash gapli qo‘shma gap.",
+      "sabab ergash gapli qo‘shma gap.",
+      "maqsad ergash gapli qo‘shma gap."
+    ],
+    "correct": "bog‘lovchisiz qo‘shma gap."
+  },
+  {
+    "question": "Ohang yordamida bog‘langan qo‘shma gap berilgan qatorni belgilang?",
+    "options": [
+      "suv keldi – nur keldi.",
+      "qachonki yoqlasang, hozir bo‘laman.",
+      "yomg‘yr tomchilayotgan bo‘lsa ham, havo iliq edi.",
+      "Alp xonadan chiqdiki, telefon jingirladi,"
+    ],
+    "correct": "suv keldi – nur keldi."
+  },
+  {
+    "question": "Qaysi gapda qaratqich kelishigi qoʻshimchasini chiqish kelishigi qoʻshimchasi bilan almashtirish mumkin?",
+    "options": [
+      "Mehmonlarning yoshi ulugʻi gapirdi",
+      "Maktanganning uyini koʻr, kerilganning toʻyini",
+      "Institut kutubxonasi birinchi qavatda",
+      "Palovning masaligʻi tayyorlab qoʻyildi"
+    ],
+    "correct": "Mehmonlarning yoshi ulugʻi gapirdi"
+  },
+  {
+    "question": "Quyidagi gaplarning qaysi biri uslub jihatidan notoʻgʻri shakllangan?",
+    "options": [
+      "Spid kasalligi bilan kasallanganlar soni ortib bormoqda",
+      "Koʻzing ogʻrisa qoʻlingni tiy, tishing ogʻrisa, tilingni",
+      "Sotiboldining xotini ogʻrib qoldi",
+      "Jarohati ogʻirligidan kasal tinmay ingrar edi"
+    ],
+    "correct": "Spid kasalligi bilan kasallanganlar soni ortib bormoqda"
+  },
+  {
+    "question": "Quyidagi gaplarning qaysi birida bir soni noaniqlikni ifodalayapti?",
+    "options": [
+      "Maktab hovlisida sizni bir kishi chaqirdi",
+      "Birdan mehmon kelib qolsa boʻladimi",
+      "Endi sizlar uchun bir juft qoʻshiq eshittiramiz",
+      "Qilgan muomalamdan bir uyaldim"
+    ],
+    "correct": "Maktab hovlisida sizni bir kishi chaqirdi"
+  },
+  {
+    "question": "Kuyidagi gapda bir soʻzning qaysi maʼnosi ifodalangan? Ikkalasining feʼli bir.",
+    "options": [
+      "Oʻxshash maʼnosi",
+      "Miqdor maʼnosi",
+      "Noaniqlik maʼnosi",
+      "Teng maʼnosi"
+    ],
+    "correct": "Oʻxshash maʼnosi"
+  },
+  {
+    "question": "Quyidagi rang bildirgan soʻzlardan badiiy uslubga tegishlisini belgilang?",
+    "options": [
+      "Zangori",
+      "Koʻk",
+      "Moviy",
+      "Yashil"
+    ],
+    "correct": "Zangori"
+  },
+  {
+    "question": "Quyidagi gapda nozik soʻzining kaysi maʼnosi ifodalangan? Bu juda nozik ish, ehtiyotkorlik lozim.",
+    "options": [
+      "Kaltis",
+      "Nazokatli",
+      "Ingichka",
+      "Moʻrt"
+    ],
+    "correct": "Kaltis"
+  },
+  {
+    "question": "Badiy uslubga xos gapni belgilang?",
+    "options": [
+      "Erta tong. Quyosh hali oʻzining zarin nurlarini sochganicha yoʻq",
+      "Salom, oʻgʻlim! Oʻqishlaring yaxshi ketyaptimi?",
+      "Seni kim aytadi oʻquvchi deb? Аhvolingga bir qara?",
+      "Kecha Hindiston Bosh vaziri rasmiy tashrif bilan Respublikamizga keldi"
+    ],
+    "correct": "Erta tong. Quyosh hali oʻzining zarin nurlarini sochganicha yoʻq"
+  },
+  {
+    "question": "Quyidagi gapda yoʻl soʻzining qaysi maʼnosi ifodalangan? Bu masala qaysi yoʻl bilan yechiladi.",
+    "options": [
+      "Usul",
+      "Tadbir",
+      "Safar",
+      "Yoʻnalish"
+    ],
+    "correct": "Usul"
+  },
+  {
+    "question": "Quyidagi gap qaysi usulubga xos? Oʻzbekiston Respublikasining Konstitutsiyasi 1992- yil 8-dekabrdan boshlab amalga kiritilsin?",
+    "options": [
+      "Rasmiy uslubga",
+      "Ilmiy uslubga",
+      "Publitsistik uslubga",
+      "Badiiy uslub"
+    ],
+    "correct": "Rasmiy uslubga"
+  },
+  {
+    "question": "Javoblardagi uslubiy jihatdan betaraf hisoblangan soʻzni toping?",
+    "options": [
+      "Chiroyli",
+      "Koʻrkam",
+      "Suluv",
+      "Koʻhlik"
+    ],
+    "correct": "Chiroyli"
+  },
+  {
+    "question": "Sinonim sifatlar berilgan qatorni aniqlang?",
+    "options": [
+      "Sezgir, ziyrak, hushyor, sergak",
+      "Cheksiz, behad, bardoshli, benihoya",
+      "Chopqir, chopag‘on, metin",
+      "Uyat, nomus, g‘urur, hayo"
+    ],
+    "correct": "Sezgir, ziyrak, hushyor, sergak"
+  },
+  {
+    "question": "Paronim so‘zlar berilgan qatorni aniqlang?",
+    "options": [
+      "Azim-azm, abzal-afzal, asir-asr",
+      "Ahil-ahl, asil-asl, katta-kichik",
+      "Adabiy, mangu, adabiy-vaqtincha",
+      "Achchiq-shirin, amir-amr, adil-adl"
+    ],
+    "correct": "Azim-azm, abzal-afzal, asir-asr"
+  },
+  {
+    "question": "So‘zlashuv uslubida qo‘llanadigan so‘zlar qatorini aniqlang?",
+    "options": [
+      "Rostdan, bo‘ldi, mayli",
+      "Bashar, mozor, yaxshi, kasal",
+      "Ado etmoq, behuda, yopiq",
+      "Voqea, barvasta, chiroyli"
+    ],
+    "correct": "Rostdan, bo‘ldi, mayli"
+  },
+  {
+    "question": "Tasviriy ifoda berilgan qatorni aniqlang?",
+    "options": [
+      "Mo‘yqalam sohiblari ko‘rgazmada o‘z ishlari bilan qatnashdilar",
+      "Shu kuni darsdan keyin sinf majlisi bo‘ldi",
+      "Bu ish og‘ir, nihoyatda og‘ir edi",
+      "Alisherning barcha yaqinlari bu gapdan ogohlar"
+    ],
+    "correct": "Mo‘yqalam sohiblari ko‘rgazmada o‘z ishlari bilan qatnashdilar"
+  },
+  {
+    "question": "Olmoshlarning qaysi turida kelishik qo‘shimchalaridan oldin egalik qo‘shimchalari bo‘lishi shart?",
+    "options": [
+      "O‘zlik olmoshlari",
+      "Kishilik olmoshlari",
+      "Ko‘rsatish olmoshlari",
+      "Belgilash olmoshlarida"
+    ],
+    "correct": "O‘zlik olmoshlari"
+  },
+  {
+    "question": "-lar qo‘shimchasi qaysi gapda kesatiq, kinoya ma’nosini ifodalagan?",
+    "options": [
+      "O‘zlariyam qadam ranjida qilibdilarda",
+      "U qanday azoblarni boshidan kechirmadi",
+      "Bu yerda bir paytlar xaroba uylar bor edi",
+      "Bu kishi ham afg‘onda xizmat kelganlardan"
+    ],
+    "correct": "O‘zlariyam qadam ranjida qilibdilarda"
+  },
+  {
+    "question": "Quyidagi gaplarning qaysi birida tushum kelishigi o‘rnida jo‘nalish kelishigini qo‘llash mumkin?",
+    "options": [
+      "Nima dedingiz? Gapingizni tushunmadim",
+      "Butun dalani o‘quvchilarning shovqini tutib ketdi",
+      "Dam oluvchilar tog‘ havosini maqtab ketishdi",
+      "Shoir yangi yozgan she’rini o‘qib berdi"
+    ],
+    "correct": "Nima dedingiz? Gapingizni tushunmadim"
+  },
+  {
+    "question": "Qaysi qatorda uslubiy betaraf so‘zlar berilgan?",
+    "options": [
+      "Yurak, yuz, gapirdi",
+      "So‘zladi, turdi, baqirdi",
+      "Jamol, yuz, bashara",
+      "So‘radi, qalb, chehra"
+    ],
+    "correct": "Yurak, yuz, gapirdi"
+  },
+  {
+    "question": "Qaysi qatorda uslubiy bo‘yoqli so‘zlar ishlatilgan?",
+    "options": [
+      "Jamol, qalb, chehra",
+      "Ro‘mol, tuz, ish",
+      "Noz, ish va, keldi",
+      "Tush, til, qalb"
+    ],
+    "correct": "Jamol, qalb, chehra"
+  },
+  {
+    "question": "Qaysi qatorda so‘zlashuv uslubiga xos so‘zlar keltirilgan?",
+    "options": [
+      "Ketti, so‘radi, pichirladi",
+      "Ming‘irladi, vaysadi, botopti",
+      "Sadoqat, totli, shirin",
+      "Maysa, barg, sokin"
+    ],
+    "correct": "Ketti, so‘radi, pichirladi"
+  },
+  {
+    "question": "Kitobiy uslubga xos so‘zlar qaysi javobda berilgan?",
+    "options": [
+      "Malak, siymo, bashar",
+      "Ovoz,sas, tovush",
+      "Gulzor, meva, ezgu",
+      "Inson, koinot, bashar"
+    ],
+    "correct": "Malak, siymo, bashar"
+  },
+  {
+    "question": "Qaysi javobda doimo -lik qo‘shimchasi bilan ishlatiladigan soʻzlarbor?",
+    "options": [
+      "Pishiqchilik, sherikchilik, to‘qchilik",
+      "Taqachilik,pishiqchilik, suvchilik",
+      "Baliqchilik, suvoqchilik, suvchilik",
+      "Ijarachilik, to‘qchilik, chilangorlik"
+    ],
+    "correct": "Pishiqchilik, sherikchilik, to‘qchilik"
+  },
+  {
+    "question": "Quyidagi so‘zlarning qaysisida -lar qo‘shimcha jamlash ma’nosini ifodalagan?",
+    "options": [
+      "Boshlarim og‘riyapti",
+      "Daraxtlar gulladi",
+      "Jiyanlarim o‘qimishli",
+      "Dadamlar yaxshilar"
+    ],
+    "correct": "Boshlarim og‘riyapti"
+  },
+  {
+    "question": "Qaysi gapda «bir» so‘zi predmetning noaniqligini bildirgan?",
+    "options": [
+      "Bir unday deysiz, bir bunday",
+      "Bir gap kam, uka",
+      "Kechagi to‘yda Gulnora bir o‘ynadi",
+      "Ona-ukalarning xarakteri bir"
+    ],
+    "correct": "Bir unday deysiz, bir bunday"
+  },
+  {
+    "question": "Qaysi gapda bo‘lishsiz fe’ldan tasdiq ma’nosi anglashiladi?",
+    "options": [
+      "Kitobni o‘qimay qo‘ymaydi",
+      "Ishga kelmay qo‘ydi",
+      "Sinfda yo‘qlama qilindi",
+      "Gazeta chiqmay qoldi"
+    ],
+    "correct": "Kitobni o‘qimay qo‘ymaydi"
+  },
+  {
+    "question": "Ritorik so‘roq gaplar qaysi javobda berilgan?",
+    "options": [
+      "Nahotki daryolar oqar teskari",
+      "Vatan so‘zi ona so‘zidir",
+      "Negasiz yaxshi ko‘rmaysiz",
+      "Tortinmasdan kelaver-chi"
+    ],
+    "correct": "Nahotki daryolar oqar teskari"
+  },
+  {
+    "question": "«Bu ish men sizga aytsam ko‘p qiziq bo‘ladi» gapida uslubiy xato nima sababdan vujudga kelgan?",
+    "options": [
+      "Tinish belgilari qo‘yilmaganligi uchun",
+      "Kirish gap bo‘lganligi uchun",
+      "Ko‘chirma gap bo‘lganligi uchun",
+      "Gap bo‘laklarining o‘rni o‘zgargani uchun"
+    ],
+    "correct": "Tinish belgilari qo‘yilmaganligi uchun"
+  },
+  {
+    "question": "«Yaxshilik qil, bolam, yomonlikni ot» gapida vergul nima uchun ishlatilgan?",
+    "options": [
+      "Undalma uchun",
+      "Kirish so‘zi uchun",
+      "Vergul kerak emas",
+      "Uyushiq bo‘lak uchun"
+    ],
+    "correct": "Undalma uchun"
+  },
+  {
+    "question": "Xabar, raport, tabriknoma, qaror, qaysi uslubda yoziladi?",
+    "options": [
+      "Rasmiy",
+      "Publitsistik",
+      "Badiiy",
+      "Ilmiy"
+    ],
+    "correct": "Rasmiy"
+  },
+  {
+    "question": "Ritorik so‘roq, inversiyali gaplar, dialoglar qaysi nutq uslubiga xos?",
+    "options": [
+      "So‘zlashuv",
+      "Badiiy",
+      "Rasmiy-ish",
+      "Publitsistik"
+    ],
+    "correct": "So‘zlashuv"
+  },
+  {
+    "question": "Shevaga xos so‘zlar qaysi nutq uslubida uchraydi?",
+    "options": [
+      "So‘zlashuv",
+      "Badiiy",
+      "Publitsistik",
+      "Ilmiy"
+    ],
+    "correct": "So‘zlashuv"
+  },
+  {
+    "question": "«Gap tuzilishiga ko‘ra sodda va qo‘shma bo‘ladi» qaysi nutq uslubida yozilgan?",
+    "options": [
+      "Ilmiy",
+      "Rasmiy",
+      "So‘zlashuv",
+      "Publitsistik"
+    ],
+    "correct": "Ilmiy"
+  },
+  {
+    "question": "«Hosilni 80 foizini mashinalarda terdik» gapida qanday uslubiy xato bor?",
+    "options": [
+      "Grammatik",
+      "Fonetik",
+      "Leksik",
+      "Punktuksion"
+    ],
+    "correct": "Grammatik"
+  },
+  {
+    "question": "«U darsga kechikib kiradi -U darsga kechikmay kirmaydi» gaplari o‘zaro qanday ma’noviy farqqa ega?",
+    "options": [
+      "Uslubiy bo‘yog‘iga ko‘ra",
+      "So‘z qurilishiga ko‘ra",
+      "Gap tuzilishida inversiya",
+      "Omonim gap"
+    ],
+    "correct": "Uslubiy bo‘yog‘iga ko‘ra"
+  },
+  {
+    "question": "Vulgarizmlar nima maqsadda ishlatiladi?",
+    "options": [
+      "Personaj nutqini individuallashtirish uchun",
+      "Sodda uslub yaratish uchun",
+      "Asar ta’sirchanligini oshirish",
+      "Zamon ruhini berish"
+    ],
+    "correct": "Personaj nutqini individuallashtirish uchun"
+  },
+  {
+    "question": "Ijobiy ekspressiv bo‘yoqli so‘zlar qaysi qatorda berilgan?",
+    "options": [
+      "Jonim, toychog‘im, go‘zal",
+      "Bobo, o‘g‘il, inson",
+      "Toshbag‘ir, sochiq, tinch",
+      "Podsho, Karim, zolim"
+    ],
+    "correct": "Jonim, toychog‘im, go‘zal"
+  },
+  {
+    "question": "Evfemizmlar nutqda nega ishlatiladi?",
+    "options": [
+      "Yumshoq aytish uchun",
+      "Qo‘pol aytish uchun",
+      "Badiiylik uchun",
+      "Barcha javoblar to‘g‘ri"
+    ],
+    "correct": "Yumshoq aytish uchun"
+  },
+  {
+    "question": "«Onajon» so‘zida ta’sirchanlik qaysi yo‘l bilan hosil qilingan?",
+    "options": [
+      "Morfologik",
+      "Leksik",
+      "Grammatik",
+      "Fonetik"
+    ],
+    "correct": "Morfologik"
+  },
+  {
+    "question": "Tildagi paronimlarning ma’nosini bilmaslik qanday uslubiy xatolarga olib keldi?",
+    "options": [
+      "Orfoepik",
+      "Frazeologik",
+      "Fonetik",
+      "Leksik"
+    ],
+    "correct": "Orfoepik"
+  },
+  {
+    "question": "«-K… Kimni bilasiz?!» matni qaysi uslubiyatda o‘rganiladi?",
+    "options": [
+      "Fonografik",
+      "Fonetik",
+      "Fonologik",
+      "Grafik"
+    ],
+    "correct": "Fonografik"
+  },
+  {
+    "question": "«Kitobning kirishida kiritmalar haqida hech gap yo‘q» gapida qanday uslubiy xato bor?",
+    "options": [
+      "So‘z qo‘llashdagi xato",
+      "Semantik",
+      "Fonetik",
+      "Orfoepik"
+    ],
+    "correct": "So‘z qo‘llashdagi xato"
+  },
+  {
+    "question": "So‘z yasalishida pleonastik (qavatli) affiksli qatorni aniqlang?",
+    "options": [
+      "To‘qimdo‘zchi, yo‘rmado‘zchi, kashtado‘zchi",
+      "O‘rmonzor, ishchi, tuyakash",
+      "Kulolchi, oshxona, yotoqxona",
+      "Kashtachilik, miskarlik, suvchi"
+    ],
+    "correct": "To‘qimdo‘zchi, yo‘rmado‘zchi, kashtado‘zchi"
+  },
+  {
+    "question": "«-Nahotki sevib qolgan bo‘lsa? – dedim men o‘z-o‘zimga» gapida qanday grammatik nuqson mavjud?",
+    "options": [
+      "Shaxsda",
+      "Egalikda",
+      "Sonda",
+      "Kelishikda"
+    ],
+    "correct": "Shaxsda"
+  },
+  {
+    "question": "«Uzra» ko‘makchisi qaysi kelishik bilan sinonimlik hosil qila oladi?",
+    "options": [
+      "Chiqish",
+      "Bosh",
+      "Qaratqich",
+      "Sifat"
+    ],
+    "correct": "Chiqish"
+  },
+  {
+    "question": "«Yosh Oybeklar bayrog‘ini ko‘taraylik balandga» gapida -lar qo‘shimchali so‘zda qanday ma’no bor?",
+    "options": [
+      "Umumlashtirish",
+      "Hurmat",
+      "Ajratish",
+      "Ko‘plik"
+    ],
+    "correct": "Umumlashtirish"
+  },
+  {
+    "question": "Yolg‘on aytgan kishi... , xatar... bor ishi ... .    Nuqtalar o‘rniga mos munosabat shaklini yasovchi qo‘shimchalarni qo‘ying.",
+    "options": [
+      "-ning, -i, -ning",
+      "-ga, -i, -da",
+      "-dan, -si, -da",
+      "-ni, -im, -si"
+    ],
+    "correct": "-ning, -i, -ning"
+  },
+  {
+    "question": "Berilgan gapda mustaqil so‘z turkumlaridan qaysi birlari qo‘llanilgan? Aql quvvatni oromdan emas, mashqdan oladi.",
+    "options": [
+      "ot, fel",
+      "ot, sifat",
+      "son, olmosh",
+      "ot, olmosh"
+    ],
+    "correct": "ot, fel"
+  },
+  {
+    "question": "So‘zlarning barchasi adabiy nutqqa mansub bo‘lgan guruhni aniqlang.",
+    "options": [
+      "Oyi, kelyapti, o‘qiyapti",
+      "Diyda, acha, jumurtqa",
+      "Galmadi, buz, duvi, dada",
+      "Jo‘q, sho‘tta, o‘rik, chumoli"
+    ],
+    "correct": "Oyi, kelyapti, o‘qiyapti"
+  },
+  {
+    "question": "Sheva so‘zlardan qanday maqsadda foylaniladi?",
+    "options": [
+      "Hudud ruhini berish uchun",
+      "Davr ruhini berish uchun",
+      "O‘tmishni tasvirlash uchun",
+      "Zamonani tasvirlash uchun"
+    ],
+    "correct": "Hudud ruhini berish uchun"
+  },
+  {
+    "question": "Logopediya fani qaysi fanlar bilan bog’langan?",
+    "options": [
+      "Umumiy anatomiya, fiziologiya, otoloringologiya, nevropatalogiya, psixopotologiya, oligofreniya klinikasi, pediatriya, fizioterapiya, tilshunoslik, psixolingvistika va maxsus pedagogika fanlari.",
+      "Anatomiya, tilshunoslik , psixologiya, kibernetika, nevrologiya , psixolingvistika",
+      "Pedagogika, psixologiya, nevrologiya, fonetika , surdopedagogika , pediatriya, maxsus pedagogika sohalari",
+      "Oligofrenopedagogika, surdopedagogika, tiflopedagogika, oligofreniya klinikasi, jarrohlik"
+    ],
+    "correct": "Umumiy anatomiya, fiziologiya, otoloringologiya, nevropatalogiya, psixopotologiya, oligofreniya klinikasi, pediatriya, fizioterapiya, tilshunoslik, psixolingvistika va maxsus pedagogika fanlari."
+  },
+  {
+    "question": "Kompensatsiya bu…?",
+    "options": [
+      "O’rnini qoplash, nosog’lom analizator funksiyasini sog’lom analizatorga yuklatilishi",
+      "Buzilgan nutqni tuzatish",
+      "Tashxis qo’yish",
+      "Organizmda qandaydir harakatlarni yo’qolishi"
+    ],
+    "correct": "O’rnini qoplash, nosog’lom analizator funksiyasini sog’lom analizatorga yuklatilishi"
+  },
+  {
+    "question": "Korreksiya nima?",
+    "options": [
+      "Nuqson turlarini aniqlash",
+      "Nuqsonlarni tuzatish",
+      "Bilinmaydigan holda keltirish",
+      "Nuqson sababini aniqlash"
+    ],
+    "correct": "Nuqson turlarini aniqlash"
+  },
+  {
+    "question": "Disgrafiya nima?",
+    "options": [
+      "Yozma nutqning buzilishi",
+      "O’qishning buzilishi",
+      "O’qish hamda yozuvning buzilishi",
+      "Og’zaki nutq nuqsoni"
+    ],
+    "correct": "Yozma nutqning buzilishi"
+  },
+  {
+    "question": "Periferik nutq apparati necha bo’limdan iborat?",
+    "options": [
+      "5 ta",
+      "7 ta",
+      "3 ta",
+      "4 ta"
+    ],
+    "correct": "5 ta"
+  },
+  {
+    "question": "Og’zaki nutq buzilishlari necha turga bo’linadi?",
+    "options": [
+      "2",
+      "3",
+      "8",
+      "9"
+    ],
+    "correct": "2"
+  },
+  {
+    "question": "Markaziy nutq apparati qayerda joylashgan va nimalardan tashkil topganligi qaysi qatorda ko’rsatilgan?",
+    "options": [
+      "Bosh miya joylashgan , bosh miya qobig’idan , qobiq osti tugunlaridan, yadro va ovoz, nafas artikulyatsiya muskullariga boruvchi nervlardan",
+      "Uzunchoq  miyada joylashgan, o’tkazuvchi nervlardan iborat",
+      "Bosh miyada joylashgan , yadro va ovoz nervlardan tashkil topgan",
+      "Bosh miyada joylashgan, o’tkazuvchi nervlardan, yadrolardan tashkil topgan."
+    ],
+    "correct": "Bosh miya joylashgan , bosh miya qobig’idan , qobiq osti tugunlaridan, yadro va ovoz, nafas artikulyatsiya muskullariga boruvchi nervlardan"
+  },
+  {
+    "question": "Dislaliya nima?",
+    "options": [
+      "Nutq tovushlarini talaffuz qila olmaslik, boshqa tovushlar bilan almashitirish,  noto’g’ri talaffuz qilish",
+      "Yozma nutq nuqsoni",
+      "Undosh tovushlarni talaffuz qila olmaslik",
+      "Unli va undosh tovushlarni  boshqa tovushlarga almashtirish"
+    ],
+    "correct": "Nutq tovushlarini talaffuz qila olmaslik, boshqa tovushlar bilan almashitirish,  noto’g’ri talaffuz qilish"
+  },
+  {
+    "question": "Sigmatizm bu?",
+    "options": [
+      "s,z, sh,j,r tovushlar talaffuzidagi kamchiliklar",
+      "“r” va “l” tovushlarini talaffuz qila olmalsik",
+      "Unli tovushlarni talaffuz eta olmaslik",
+      "Baynalminal tovushlarni talaffuz eta olmaslik"
+    ],
+    "correct": "s,z, sh,j,r tovushlar talaffuzidagi kamchiliklar"
+  },
+  {
+    "question": "Dislaliyaning qanday turlari mavjud?",
+    "options": [
+      "Sigmatizm, rotatizm, lombatizm, kappatizm, gammatizm, xitizm, yotatizm, jarangli undosh tovushlar talaffuzidagi kamchiliklar",
+      "Xitizm, yotizm, rotatizm, kappatizm",
+      "Lombatizm, rotatizm,  sigmatizm",
+      "Jarangli undosh tovushlar talaffuzidagi kamchiliklar rotatizm, kappatizm"
+    ],
+    "correct": "Sigmatizm, rotatizm, lombatizm, kappatizm, gammatizm, xitizm, yotatizm, jarangli undosh tovushlar talaffuzidagi kamchiliklar"
+  },
+  {
+    "question": "Dizartriya nutq nuqsoni ta’rifi qaysi qatorda to’g’ri berilgan?",
+    "options": [
+      "Dizartriya bu nutq apparati innervatsiyasining organic buzilishi sababli, nutqning talaffuz tomondan buzilishi",
+      "Dizartriya bu ovozning bo’lmasligi",
+      "Dizartriya bu nutq apparatining anatomic va fiziologik kamchiliklari sababli ovoz tembri  va tovushlar talaffuzidagi kamchilik",
+      "Dizartriya bu nutqning yo’qligi, nutqsizlik holatidir"
+    ],
+    "correct": "Dizartriya bu nutq apparati innervatsiyasining organic buzilishi sababli, nutqning talaffuz tomondan buzilishi"
+  },
+  {
+    "question": "Alaliyaning qanday shaklllari bor?",
+    "options": [
+      "sensor , motor",
+      "ochiq , yopiq",
+      "adekvat, afferent",
+      "verbal, gnosis"
+    ],
+    "correct": "sensor , motor"
+  },
+  {
+    "question": "Duduqlanish nutq nuqsoni ta’rifi qaysi qatorda berilgan?",
+    "options": [
+      "Nutq apparati muskullarining tortishishi natijasida nutq ohangi, sur’atining buzilishi",
+      "Nutq tempining patologik sekinlashuvi",
+      "Nutq tempi, sur’atining buzilishi",
+      "Nutq tempining tezlashishi"
+    ],
+    "correct": "Nutq apparati muskullarining tortishishi natijasida nutq ohangi, sur’atining buzilishi"
+  },
+  {
+    "question": "Anartiya nima?",
+    "options": [
+      "nutq butunlay tushunarsizligi , dizartriyaning og’ir formasi",
+      "Tutilib gapirish",
+      "juda tez gapirish",
+      "juda sekin gapirish"
+    ],
+    "correct": "nutq butunlay tushunarsizligi , dizartriyaning og’ir formasi"
+  },
+  {
+    "question": "Aliliya nima?",
+    "options": [
+      "BOLANING ONA QORNIDAGI VA DASTLABKI RIVOJLANISHIDA NUTQ DOIRASINING DASTLABKI  JAROHOTLARI NATIJASIDA RIVOJLANMAY QOLISHI",
+      "Nutq apparati, innervatsiyasining organic buzilishi sababli nutqning talaffuz tomonidan buzilishi",
+      "Nutq tovushlarini talaffuz eta olmaslik va noto’g’ri talaffus qilish",
+      "Nutq apparati muskullarining  tortilishi natijasida nutqning sur’at-ohangining buzilishi"
+    ],
+    "correct": "BOLANING ONA QORNIDAGI VA DASTLABKI RIVOJLANISHIDA NUTQ DOIRASINING DASTLABKI  JAROHOTLARI NATIJASIDA RIVOJLANMAY QOLISHI"
+  },
+  {
+    "question": "Disleksiya nima?",
+    "options": [
+      "O’qishning buzilishi",
+      "Gapirishdagi nuqson, tez gapirish",
+      "Yozuv malakalarining buzilishi",
+      "Tovushlarni boshqa tovushlarga almashtirish"
+    ],
+    "correct": "O’qishning buzilishi"
+  },
+  {
+    "question": "Sensor alaliya qaysi qatorda to’liq  ko’rsatilgan?",
+    "options": [
+      "Bosh miya chap yarim shari yuqorisining jarohatlanishi natijasida paydo bo’ladi , nutqni tushunishida kamchilik bo’ladi",
+      "Nutqiy va nutqiy bo’lmagan belgilar majmuini tashkil etuvchi murakkab sindrom",
+      "Lug’at boyligi sekin, nutqiy amaliyotda shu so’zlardan o’rinsiz noto’g’ri foydalanadilar",
+      "Nutqdan tashqari turli darajada nevrologik  belgilar kuzatiladi, harakatlari noto’g’ri bo’ladi."
+    ],
+    "correct": "Bosh miya chap yarim shari yuqorisining jarohatlanishi natijasida paydo bo’ladi , nutqni tushunishida kamchilik bo’ladi"
+  },
+  {
+    "question": "Rinololaiya nutq nuqsoniga ta’rif bering?",
+    "options": [
+      "Nutq apparatining anatomic va fiziologik nuqsonlari sababli ovoz tembri va tovushlar talaffuzidagi buzilishidir",
+      "Nutq apparatining inervatsiyasining organic buzilishi sababli, nutqning talaffuz tomonidan buzilishi",
+      "Bosh miya qobig’I nutq markazining organic jarohatlari natijasida nutqning rivojlanmasligidir.",
+      "Ovoz hosil bo’lishining anatomic-fiziologik mexanizmining buzilish"
+    ],
+    "correct": "Nutq apparatining anatomic va fiziologik nuqsonlari sababli ovoz tembri va tovushlar talaffuzidagi buzilishidir"
+  },
+  {
+    "question": "Afaziya nutq nuqsoni ta’rifi qaysi qatorda to’liq ko’rsatilgan?",
+    "options": [
+      "Bosh miyaning local jarohatlanishi natijasida nutqning to’la yoki qisman yo’qolishi",
+      "O’zgalar nutqini ongsiz ravishda bir necha marta takrorlash",
+      "Nutq tempining buzilishi",
+      "Nutq ohangi, sur’ati , tempining buzilishi"
+    ],
+    "correct": "Bosh miyaning local jarohatlanishi natijasida nutqning to’la yoki qisman yo’qolishi"
+  },
+  {
+    "question": "Bradilaliya nima?",
+    "options": [
+      "Nutq tempining sekinlashuvi",
+      "Tutilib gapirish",
+      "Umuman gapirmaslik",
+      "Eshitmaslik"
+    ],
+    "correct": "Nutq tempining sekinlashuvi"
+  },
+  {
+    "question": "Exolaliya nima?",
+    "options": [
+      "O’zgalar gapini ongsiz ravishda bir necha marta  takrorolash",
+      "eshitish pastligi",
+      "Eshitayotgan nutqni idrok etmaslik",
+      "Nutqning total yo’qolishi"
+    ],
+    "correct": "O’zgalar gapini ongsiz ravishda bir necha marta  takrorolash"
+  },
+  {
+    "question": "Taxilaliya nima?",
+    "options": [
+      "Nutq tempining patologik tezlashishi",
+      "O’zgalar nutqini takrorlash",
+      "Nutq apparatining falajlanishi",
+      "Nutq tempining patologik sekinlashuvi"
+    ],
+    "correct": "Nutq tempining patologik tezlashishi"
+  },
+  {
+    "question": "Tovush qo’yish necha usulda  amalga oshiriladi?",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "7"
+    ],
+    "correct": "3"
+  },
+  {
+    "question": "Rotatizm bu nima?",
+    "options": [
+      "“R” tovushini nutqda qo’llsy olmaslik, noto’g’ri talaffuz etish",
+      "Sirg’aluvchi tovushlarni noto’g’ri talaffuz qilish",
+      "R,l  tovushlarni noto’g’ri talaffuz etish",
+      "Sonor tovushlarni noto’g’ri talaffuz etish"
+    ],
+    "correct": "“R” tovushini nutqda qo’llsy olmaslik, noto’g’ri talaffuz etish"
+  },
+  {
+    "question": "Progeniya nima?",
+    "options": [
+      "Tanglay yoriqligi",
+      "lablarning qalinligi",
+      "Pastki jag’ning oldinga chiqishi",
+      "Yuqori jag’ning oldinga chiqishi"
+    ],
+    "correct": "Pastki jag’ning oldinga chiqishi"
+  },
+  {
+    "question": "Portlovchi undoshlar  qaysi qatorda to’g’ri berilgan?",
+    "options": [
+      "b, g,d,j,k,p,t,ch,q",
+      "v,g,d,f,n,l",
+      "b,p,d,,k,s,sh,m",
+      "q,g’,x,g"
+    ],
+    "correct": "b, g,d,j,k,p,t,ch,q"
+  },
+  {
+    "question": "Til oldi  undoshlari qaysi qatorda to’g’ri ko’rsatilgan?",
+    "options": [
+      "D,J, X , Z,L,N,R,S, t,CH,Sh",
+      "K,G,Q,G’,X",
+      "Y,K,M,N,L,S,Sh",
+      "B,R,M,N,L"
+    ],
+    "correct": "D,J, X , Z,L,N,R,S, t,CH,Sh"
+  },
+  {
+    "question": "Sirg’aluvchi undoshlar qatorini ko’rsating?",
+    "options": [
+      "b,z,j,y,s,f,x,sh,g’,x",
+      "b,g,d,j,k,p,t,ch,q",
+      "b,v,g,j,z,y",
+      "sh,s,ch,j,z"
+    ],
+    "correct": "b,z,j,y,s,f,x,sh,g’,x"
+  },
+  {
+    "question": "Prognatiya nima?",
+    "options": [
+      "yuqori jag’ning oldinga chiqishi",
+      "sekin gapirish",
+      "tez gapirish",
+      "pastki jag’ning oldinga chiqishi"
+    ],
+    "correct": "yuqori jag’ning oldinga chiqishi"
+  },
+  {
+    "question": "Nafas olish bo’limiga nimalar kiradi?",
+    "options": [
+      "ko’krak qafasi, Bronx, traxeya",
+      "til, jag, yumshoq va qattiq tanglay",
+      "hiqildoq, ovoz paychalari",
+      "hiqildoq , o’pka, Bronx"
+    ],
+    "correct": "ko’krak qafasi, Bronx, traxeya"
+  },
+  {
+    "question": "Logopedik mashg’ulot bosqichlari nechta va  qaysilar?",
+    "options": [
+      "Tayyorlov, asosiy, yakunlovchi, mustahkamlovchi",
+      "Asosiy , yakunlovchi , mustahkamlovchi",
+      "Rivojlantiruvchi",
+      "Mustahkamlovchi"
+    ],
+    "correct": "Tayyorlov, asosiy, yakunlovchi, mustahkamlovchi"
+  },
+  {
+    "question": "Gammatizm nima?",
+    "options": [
+      "“G” tovushini talaffuz qila olmaslik",
+      "“L” tovushini talaffuz qila olmaslik",
+      "“D” tovushini talaffuz qila olmaslik",
+      "“S” tovushini talaffuz qila olmaslik"
+    ],
+    "correct": "“G” tovushini talaffuz qila olmaslik"
+  },
+  {
+    "question": "Logopad shaxsi kim?",
+    "options": [
+      "Nutqida nuqsoni bor kishi",
+      "Nutq nuqsonini bartaraf etadigan mutaxasis",
+      "Nutq nuqsoni bor kishilarning nutq nuqsonini taxlil qiladigan shaxs",
+      "nutq nuqsonlarini bartaraf etish metodikasini yaratadigan mutaxassis"
+    ],
+    "correct": "Nutqida nuqsoni bor kishi"
+  },
+  {
+    "question": "Rinolaliya turlarini ayting?",
+    "options": [
+      "Hamma javoblar to’g’ri",
+      "Ochiq rinolaliya",
+      "yopiq rinolaliya",
+      "Aralash rinolaliya"
+    ],
+    "correct": "Hamma javoblar to’g’ri"
+  },
+  {
+    "question": "Logopediyani fan sohasida ta’riflang?",
+    "options": [
+      "Bolalarda nutq nuqsoni ni bartaraf etish bilan shug’ullanadigan fan",
+      "Aqliy va jismoniy rivojlanishida kamchiligi bo’lgan bolalarning ta’limi bilan shug’ullanadigan fan",
+      "Nutq buzilishlari haqidagi maxsus ta’lim  va tarbiya vositasida nutq buzilishlarini o’rganish, tuzatish va oldini olish haqidagi pedagogic fandir.",
+      "Turli xildagi nuqsonlarni bartaraf etish va maxsus dasturlar asosida ta’lim-tarbiyalash to’g’risidagi tibbiy fandir."
+    ],
+    "correct": "Bolalarda nutq nuqsoni ni bartaraf etish bilan shug’ullanadigan fan"
+  },
+  {
+    "question": "Og’zaki nutq nuqsoniga nimalar kiradi?",
+    "options": [
+      "Afaziya, alaliya, dizartriya, rinolaliya, dislaliya, duduqlanish, taxilaliya, bradalaliya, disfoniya",
+      "Disleksiya, dislaliya, duduqlanish ,alaliya ,afaziya",
+      "Alaliya, afaziya, duduqlanish, dislaliya, disgrafiya",
+      "Disfoniya, disleksiya, taxilaliya, bradilaliya, afaziya, alaliya"
+    ],
+    "correct": "Afaziya, alaliya, dizartriya, rinolaliya, dislaliya, duduqlanish, taxilaliya, bradalaliya, disfoniya"
+  },
+  {
+    "question": "Disfoniya (afoniya)qanday nutq nuqsoni?",
+    "options": [
+      "Tovush apparatinining patologik o’zgarishlari sababli fonatsiyaning yo’qolishi.",
+      "Yozish jarayonining  qisman o’ziga xos ravishda buzilishi",
+      "O’qish jarayonining  qisman o’ziga xos buzlishi",
+      "Tovush tembri va talaffuzining nutq apparatidagi anatomic fiziologik nuqsonlar bilan bog’liq buzilishi"
+    ],
+    "correct": "Tovush apparatinining patologik o’zgarishlari sababli fonatsiyaning yo’qolishi."
+  },
+  {
+    "question": "Bola nutqining shakllanishining A.N.Leontyev nechta davrga bo’lgan?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "correct": "4"
+  },
+  {
+    "question": "Dislaliyani bartaraf etishda logopedik ta’sir qanday bosqichda amalga oshiriladi?",
+    "options": [
+      "TAYYORLOV BOSHLANGICH",
+      "tayyorlov, rivojlantiruvchi",
+      "tayyorlov, talaffuz ko’nikmlalarini shakllantirish",
+      "Tayyrolov bosqich."
+    ],
+    "correct": "TAYYORLOV BOSHLANGICH"
+  }
+]
